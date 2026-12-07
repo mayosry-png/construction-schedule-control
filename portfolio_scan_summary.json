@@ -1,0 +1,14 @@
+{
+  "projects": 70,
+  "projects_analysed": 69,
+  "failed": [
+    "hela-2l"
+  ],
+  "total_activities": 140908,
+  "total_links": 350021,
+  "median_activities": 283,
+  "largest_project_activities": 22422,
+  "median_critical_share": 0.1364,
+  "median_mean_float_days": 42.46,
+  "projects_with_progress": 16
+}

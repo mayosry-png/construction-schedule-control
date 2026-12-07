@@ -1,0 +1,26 @@
+activity,activity_id,planned_days,delay_days_if_25pct_long,criticality_index
+Slab form works,129799,15.0,3.75,0.422
+Slab form works,129803,15.0,3.75,0.422
+Slab form works,129801,15.0,3.75,0.422
+R.C footings form work,129797,7.0,1.75,0.422
+Water proofing membrane,129805,7.0,1.75,0.422
+R.C footings steel works,129823,7.0,1.75,0.422
+P.C  footings formwork,129807,5.0,1.25,0.411
+Columns form works,129798,4.0,1.0,0.422
+Slopped plain concrete,129809,3.0,0.75,0.449
+Heat insulation,129806,3.0,0.75,0.449
+Columns Steel works,129811,3.0,0.75,0.422
+Engineer inspection&approval for Slopped P.C,130415,1.0,0.25,0.449
+Engineer inspection&approval for Heat insulation,130412,1.0,0.25,0.449
+Slopped P.C Pouring,130480,1.0,0.25,0.437
+Columns steel works ISPECTION,130210,1.0,0.25,0.422
+Columns form works ISPECTION,130113,1.0,0.25,0.422
+R.C footings Pouring works,129822,1.0,0.25,0.422
+Slab form works inspection,130213,1.0,0.25,0.422
+Columns steel works ISPECTION,130220,1.0,0.25,0.422
+Slab form works,130009,10.0,0.0,0.247
+Engineer inspection&approval for Slopped P.C,130395,1.0,0.0,0.035
+Columns Steel works,130023,3.0,0.0,0.247
+Slopped plain concrete,129984,7.0,0.0,0.0
+Engineer inspection&approval for Heat insulation,130347,1.0,0.0,0.0
+Slab form works,130492,10.0,0.0,0.247

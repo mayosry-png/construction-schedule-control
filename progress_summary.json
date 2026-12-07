@@ -1,0 +1,13 @@
+{
+  "data_date": "2012-05-16",
+  "planned_finish": "2012-10-15",
+  "forecast_finish": "2012-12-12",
+  "planned_pct_at_data_date": 26.52,
+  "asbuilt_pct_at_data_date": 39.54,
+  "variance_pp": 13.02,
+  "earned_weight_days": 1017.0,
+  "total_weight_days": 2572.0,
+  "activities_weighted": 1057,
+  "completed_activities": 392,
+  "slip_working_days": 42
+}

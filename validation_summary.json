@@ -1,0 +1,92 @@
+{
+  "validation_project": "katamya air base",
+  "case_project": "PORTO MATROUH",
+  "conventions": {
+    "Mon-Fri": {
+      "n": 311,
+      "exact_dates": 3,
+      "exact_share": 0.0096,
+      "within_1_working_day": 3,
+      "within_1_working_day_share": 0.0096,
+      "median_abs_delta_days": 50,
+      "float_compared": 311,
+      "float_exact_share": 1.0
+    },
+    "Sun-Thu": {
+      "n": 311,
+      "exact_dates": 3,
+      "exact_share": 0.0096,
+      "within_1_working_day": 3,
+      "within_1_working_day_share": 0.0096,
+      "median_abs_delta_days": 52,
+      "float_compared": 311,
+      "float_exact_share": 1.0
+    },
+    "6-day (Friday off)": {
+      "n": 311,
+      "exact_dates": 310,
+      "exact_share": 0.9968,
+      "within_1_working_day": 311,
+      "within_1_working_day_share": 1.0,
+      "median_abs_delta_days": 0,
+      "float_compared": 311,
+      "float_exact_share": 1.0
+    },
+    "7-day": {
+      "n": 311,
+      "exact_dates": 3,
+      "exact_share": 0.0096,
+      "within_1_working_day": 3,
+      "within_1_working_day_share": 0.0096,
+      "median_abs_delta_days": 36,
+      "float_compared": 311,
+      "float_exact_share": 1.0
+    },
+    "case_study": {
+      "Mon-Fri": {
+        "n": 639,
+        "exact_dates": 3,
+        "exact_share": 0.0047,
+        "within_1_working_day": 8,
+        "within_1_working_day_share": 0.0125,
+        "median_abs_delta_days": 42,
+        "float_compared": 639,
+        "float_exact_share": 0.2128
+      },
+      "Sun-Thu": {
+        "n": 639,
+        "exact_dates": 3,
+        "exact_share": 0.0047,
+        "within_1_working_day": 6,
+        "within_1_working_day_share": 0.0094,
+        "median_abs_delta_days": 42,
+        "float_compared": 639,
+        "float_exact_share": 0.2128
+      },
+      "6-day (Friday off)": {
+        "n": 639,
+        "exact_dates": 34,
+        "exact_share": 0.0532,
+        "within_1_working_day": 38,
+        "within_1_working_day_share": 0.0595,
+        "median_abs_delta_days": 25,
+        "float_compared": 639,
+        "float_exact_share": 0.2128
+      },
+      "7-day": {
+        "n": 639,
+        "exact_dates": 3,
+        "exact_share": 0.0047,
+        "within_1_working_day": 10,
+        "within_1_working_day_share": 0.0156,
+        "median_abs_delta_days": 18,
+        "float_compared": 639,
+        "float_exact_share": 0.2128
+      }
+    }
+  },
+  "best_convention": "6-day (Friday off)",
+  "validation_cpm_duration_days": 626.0,
+  "case_remaining_duration_days": 151.0,
+  "case_deterministic_finish": "2012-12-12"
+}

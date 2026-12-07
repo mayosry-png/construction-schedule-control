@@ -1,0 +1,29 @@
+{
+  "project": "PORTO MATROUH",
+  "data_date": "2012-05-16",
+  "activities": 1091,
+  "real_activities": 1057,
+  "links": 1435,
+  "completed": 392,
+  "in_progress": 30,
+  "not_started": 635,
+  "critical_path_length": 51,
+  "critical_activities": 52,
+  "critical_share": 0.0492,
+  "near_critical_within_5_days": 106,
+  "median_total_float_days": 66.0,
+  "zero_float_share": 0.0454,
+  "remaining_duration_days": 151.0,
+  "portfolio_context": {
+    "activities": 1091,
+    "real_activities": 1057,
+    "links": 1435,
+    "duration_days": 151.0,
+    "critical_activities": 48,
+    "critical_share": 0.04541154210028382,
+    "mean_total_float_days": 60.45912961210995,
+    "zero_float_activities": 48,
+    "near_critical_activities": 58
+  },
+  "cost_coverage": 0.358
+}

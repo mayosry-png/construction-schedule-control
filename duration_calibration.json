@@ -1,0 +1,102 @@
+{
+  "activities": 10902,
+  "projects": 17,
+  "projects_used_for_calibration": 14,
+  "raw_ratio": {
+    "p10": 0.5,
+    "p25": 1.0,
+    "median": 1.125,
+    "p75": 2.571,
+    "p90": 6.0,
+    "mean": 2.754,
+    "share_slower_than_planned": 0.5253
+  },
+  "buckets": [
+    {
+      "bucket": "1 day",
+      "min_days": 1,
+      "max_days": 1,
+      "n": 939,
+      "p25": 1.0,
+      "median": 1.0,
+      "p75": 3.0,
+      "p90": 10.0,
+      "mean": 4.32
+    },
+    {
+      "bucket": "2-3 days",
+      "min_days": 2,
+      "max_days": 3,
+      "n": 1097,
+      "p25": 1.0,
+      "median": 1.333,
+      "p75": 3.0,
+      "p90": 10.0,
+      "mean": 3.788
+    },
+    {
+      "bucket": "4-10 days",
+      "min_days": 4,
+      "max_days": 10,
+      "n": 5101,
+      "p25": 1.0,
+      "median": 1.111,
+      "p75": 2.778,
+      "p90": 6.778,
+      "mean": 2.852
+    },
+    {
+      "bucket": "11-30 days",
+      "min_days": 11,
+      "max_days": 30,
+      "n": 2765,
+      "p25": 0.933,
+      "median": 1.167,
+      "p75": 2.286,
+      "p90": 4.632,
+      "mean": 2.086
+    },
+    {
+      "bucket": "31+ days",
+      "min_days": 31,
+      "max_days": null,
+      "n": 1000,
+      "p25": 0.794,
+      "median": 1.173,
+      "p75": 1.882,
+      "p90": 3.294,
+      "mean": 1.492
+    }
+  ],
+  "project_factor_sample": [
+    0.6,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.3158,
+    1.3333,
+    1.3333,
+    3.0801,
+    3.5
+  ],
+  "project_factor_fit": {
+    "median": 1.0,
+    "sigma_log": 0.448,
+    "max": 3.5
+  },
+  "project_factor": {
+    "p25": 1.0,
+    "median": 1.0,
+    "p75": 1.333,
+    "max": 3.5
+  },
+  "within_project_half_iqr": {
+    "median": 0.736,
+    "mean": 0.774
+  }
+}

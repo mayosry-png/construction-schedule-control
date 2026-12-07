@@ -1,0 +1,9 @@
+check,convention,activities,exact_dates,exact_share,within_1_day_share,float_exact_share
+katamya air base,Mon-Fri,311,3,0.0096,0.0096,1.0
+katamya air base,Sun-Thu,311,3,0.0096,0.0096,1.0
+katamya air base,6-day (Friday off),311,310,0.9968,1.0,1.0
+katamya air base,7-day,311,3,0.0096,0.0096,1.0
+PORTO MATROUH,Mon-Fri,639,3,0.0047,0.0125,0.2128
+PORTO MATROUH,Sun-Thu,639,3,0.0047,0.0094,0.2128
+PORTO MATROUH,6-day (Friday off),639,34,0.0532,0.0595,0.2128
+PORTO MATROUH,7-day,639,3,0.0047,0.0156,0.2128

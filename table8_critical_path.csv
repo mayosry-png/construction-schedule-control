@@ -1,0 +1,52 @@
+sequence,activity_id,activity,status,duration_days,start,finish,total_float_days
+1,129453,Receive advanced payment,TK_Complete,0.0,2012-05-16,2012-05-16,0.0
+2,129451,Commencement date,TK_Complete,0.0,2012-05-16,2012-05-16,0.0
+3,129450,Site preparation,TK_Complete,0.0,2012-05-16,2012-05-16,0.0
+4,129566,Building 7,TK_NotStart,0.0,2012-05-16,2012-05-16,0.0
+5,129583,P.C footings,TK_NotStart,1.0,2012-05-18,2012-05-18,0.0
+6,129597,P.C footings,TK_NotStart,1.0,2012-05-28,2012-05-28,0.0
+7,129807,P.C  footings formwork,TK_NotStart,5.0,2012-05-30,2012-06-05,0.0
+8,130046,Engineer Release Pouring,TK_NotStart,1.0,2012-06-06,2012-06-06,0.0
+9,130061,P.C  footings concrete pouring,TK_NotStart,1.0,2012-06-07,2012-06-07,0.0
+10,129797,R.C footings form work,TK_NotStart,7.0,2012-06-08,2012-06-18,0.0
+11,130441,Engineer inspection & approval formwork,TK_NotStart,1.0,2012-06-19,2012-06-19,0.0
+12,129823,R.C footings steel works,TK_NotStart,7.0,2012-06-20,2012-06-28,0.0
+13,130442,Engineer inspection & approval steel work,TK_NotStart,1.0,2012-06-29,2012-06-29,0.0
+14,129822,R.C footings Pouring works,TK_NotStart,1.0,2012-07-02,2012-07-02,0.0
+15,129798,Columns form works,TK_NotStart,4.0,2012-07-03,2012-07-06,0.0
+16,130113,Columns form works ISPECTION,TK_NotStart,1.0,2012-07-09,2012-07-09,0.0
+17,129811,Columns Steel works,TK_NotStart,3.0,2012-07-10,2012-07-12,0.0
+18,130210,Columns steel works ISPECTION,TK_NotStart,1.0,2012-07-13,2012-07-13,0.0
+19,129810,Columns Pouring works,TK_NotStart,1.0,2012-07-16,2012-07-16,0.0
+20,129799,Slab form works,TK_NotStart,15.0,2012-07-17,2012-08-06,0.0
+21,130213,Slab form works inspection,TK_NotStart,1.0,2012-08-07,2012-08-07,0.0
+22,129816,Slab steel works,TK_NotStart,4.0,2012-08-08,2012-08-13,0.0
+23,130214,Slab steel works inspection,TK_NotStart,1.0,2012-08-14,2012-08-14,0.0
+24,129817,Slab Pouring works,TK_NotStart,1.0,2012-08-15,2012-08-15,0.0
+25,129800,Columns form works,TK_NotStart,4.0,2012-08-16,2012-08-21,0.0
+26,130114,Columns form works ISPECTION,TK_NotStart,1.0,2012-08-22,2012-08-22,0.0
+27,129813,Columns Steel works,TK_NotStart,3.0,2012-08-23,2012-08-27,0.0
+28,130215,Columns steel works ISPECTION,TK_NotStart,1.0,2012-08-28,2012-08-28,0.0
+29,129812,Columns Pouring works,TK_NotStart,1.0,2012-08-29,2012-08-29,0.0
+30,129801,Slab form works,TK_NotStart,15.0,2012-08-30,2012-09-19,0.0
+31,130218,Slab form works inspection,TK_NotStart,1.0,2012-09-20,2012-09-20,0.0
+32,129818,Slab steel works,TK_NotStart,4.0,2012-09-21,2012-09-26,0.0
+33,130219,Slab steel works inspection,TK_NotStart,1.0,2012-09-27,2012-09-27,0.0
+34,129819,Slab Pouring works,TK_NotStart,1.0,2012-09-28,2012-09-28,0.0
+35,129802,Columns form works,TK_NotStart,8.0,2012-10-01,2012-10-10,0.0
+36,130115,Columns form works ISPECTION,TK_NotStart,1.0,2012-10-11,2012-10-11,0.0
+37,129815,Columns Steel works,TK_NotStart,3.0,2012-10-12,2012-10-16,0.0
+38,130220,Columns steel works ISPECTION,TK_NotStart,1.0,2012-10-17,2012-10-17,0.0
+39,129814,Columns Pouring works,TK_NotStart,1.0,2012-10-18,2012-10-18,0.0
+40,129803,Slab form works,TK_NotStart,15.0,2012-10-19,2012-11-08,0.0
+41,130223,Slab form works inspection,TK_NotStart,1.0,2012-11-09,2012-11-09,0.0
+42,129820,Slab steel works,TK_NotStart,4.0,2012-11-12,2012-11-15,0.0
+43,130224,Slab steel works inspection,TK_NotStart,1.0,2012-11-16,2012-11-16,0.0
+44,129821,Slab Pouring works,TK_NotStart,1.0,2012-11-19,2012-11-19,0.0
+45,129805,Water proofing membrane,TK_NotStart,7.0,2012-11-20,2012-11-28,0.0
+46,130411,Engineer inspection&approval for water proofing,TK_NotStart,1.0,2012-11-29,2012-11-29,0.0
+47,129806,Heat insulation,TK_NotStart,3.0,2012-11-30,2012-12-04,0.0
+48,130412,Engineer inspection&approval for Heat insulation,TK_NotStart,1.0,2012-12-05,2012-12-05,0.0
+49,129809,Slopped plain concrete,TK_NotStart,3.0,2012-12-06,2012-12-10,0.0
+50,130415,Engineer inspection&approval for Slopped P.C,TK_NotStart,1.0,2012-12-11,2012-12-11,0.0
+51,130480,Slopped P.C Pouring,TK_NotStart,1.0,2012-12-12,2012-12-12,0.0

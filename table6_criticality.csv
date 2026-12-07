@@ -1,0 +1,16 @@
+activity,activity_id,planned_days,criticality_index,correlation_with_finish
+Slopped plain concrete,129809,3.0,0.449,0.805
+Engineer inspection&approval for Slopped P.C,130415,1.0,0.449,0.798
+Heat insulation,129806,3.0,0.449,0.809
+Engineer inspection&approval for Heat insulation,130412,1.0,0.449,0.804
+Slopped P.C Pouring,130480,1.0,0.437,0.806
+Columns steel works ISPECTION,130210,1.0,0.422,0.806
+Columns form works ISPECTION,130113,1.0,0.422,0.803
+Columns Steel works,129811,3.0,0.422,0.809
+R.C footings Pouring works,129822,1.0,0.422,0.806
+R.C footings form work,129797,7.0,0.422,0.81
+Slab form works inspection,130213,1.0,0.422,0.807
+Columns form works,129798,4.0,0.422,0.803
+Slab form works,129799,15.0,0.422,0.834
+Columns steel works ISPECTION,130220,1.0,0.422,0.803
+Water proofing membrane,129805,7.0,0.422,0.811

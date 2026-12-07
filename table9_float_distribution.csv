@@ -1,0 +1,1058 @@
+activity_id,activity,status,duration_days,total_float_days,free_float_days,on_driving_path
+129450,Site preparation,TK_Complete,0.0,0.0,0.0,yes
+129454,P.C footings,TK_Complete,0.0,55.0,0.0,no
+129455,R.c footings,TK_Complete,0.0,53.0,0.0,no
+129456,Ground floor columns,TK_NotStart,1.0,56.0,0.0,no
+129457,Ground floor slabs,TK_Complete,0.0,67.0,0.0,no
+129458,first floor columns,TK_NotStart,1.0,68.0,0.0,no
+129459,First floor slab,TK_NotStart,1.0,77.0,0.0,no
+129460,Second floor columns,TK_NotStart,1.0,90.0,0.0,no
+129461,Second floor slab,TK_NotStart,1.0,98.0,0.0,no
+129462,Building 1,TK_Complete,0.0,108.7,0.0,no
+129463,Building 2,TK_Complete,0.0,120.4,0.0,no
+129464,Building 3,TK_Complete,0.0,99.5,0.0,no
+129465,Building 4,TK_Complete,0.0,120.4,0.0,no
+129466,P.C footings,TK_Complete,0.0,85.4,0.0,no
+129467,R.c footings,TK_Complete,0.0,81.4,0.0,no
+129468,Ground floor columns,TK_Complete,0.0,78.4,0.0,no
+129469,Ground floor slabs,TK_Complete,0.0,78.4,0.0,no
+129470,first floor columns,TK_Complete,0.0,78.4,0.0,no
+129471,First floor slab,TK_Complete,0.0,78.4,0.0,no
+129472,Second floor columns,TK_NotStart,1.0,79.0,0.0,no
+129473,Second floor slab,TK_NotStart,1.0,93.0,0.0,no
+129474,P.C footings,TK_Complete,0.0,57.0,0.0,no
+129475,R.c footings,TK_Complete,0.0,53.0,0.0,no
+129476,Ground floor columns,TK_Complete,0.0,50.0,0.0,no
+129477,Ground floor slabs,TK_Complete,0.0,50.0,0.0,no
+129478,first floor columns,TK_Complete,0.0,51.0,0.0,no
+129479,First floor slab,TK_Complete,0.0,60.0,0.0,no
+129480,Second floor columns,TK_NotStart,1.0,81.0,0.0,no
+129481,Second floor slab,TK_NotStart,1.0,95.0,0.0,no
+129482,P.C footings,TK_Complete,0.0,65.0,0.0,no
+129483,R.c footings,TK_Complete,0.0,62.0,0.0,no
+129484,Ground floor columns,TK_Complete,0.0,59.0,0.0,no
+129485,Ground floor slabs,TK_NotStart,1.0,57.0,0.0,no
+129486,first floor columns,TK_NotStart,1.0,57.0,0.0,no
+129487,First floor slab,TK_NotStart,1.0,59.0,0.0,no
+129488,Second floor columns,TK_NotStart,1.0,81.0,0.0,no
+129489,Second floor slab,TK_NotStart,1.0,95.0,0.0,no
+129490,P.C footings,TK_Complete,0.0,78.9,0.0,no
+129491,R.c footings,TK_Complete,0.0,74.9,0.0,no
+129492,Ground floor columns,TK_Complete,0.0,71.9,0.0,no
+129493,Ground floor slabs,TK_Complete,0.0,71.9,0.0,no
+129494,first floor columns,TK_Complete,0.0,69.9,0.0,no
+129495,First floor slab,TK_Complete,0.0,71.5,0.0,no
+129496,Second floor columns,TK_NotStart,1.0,77.0,0.0,no
+129497,Second floor slab,TK_NotStart,1.0,91.0,0.0,no
+129498,P.C footings,TK_Complete,0.0,55.0,39.1,no
+129499,R.c footings,TK_Complete,0.0,53.0,37.1,no
+129500,Ground floor columns,TK_NotStart,1.0,56.0,40.1,no
+129501,Ground floor slabs,TK_Complete,0.0,67.0,51.1,no
+129502,first floor columns,TK_NotStart,1.0,68.0,52.1,no
+129503,First floor slab,TK_NotStart,1.0,77.0,61.1,no
+129504,Second floor columns,TK_NotStart,1.0,90.0,74.1,no
+129505,Second floor slab,TK_NotStart,1.0,98.0,82.1,no
+129506,Building 1,TK_Complete,0.0,108.7,0.0,no
+129507,Building 2,TK_Complete,0.0,120.4,0.0,no
+129508,Building 3,TK_Complete,0.0,99.5,0.0,no
+129509,Building 4,TK_Complete,0.0,120.4,0.0,no
+129510,P.C footings,TK_Complete,0.0,85.4,0.0,no
+129511,R.c footings,TK_Complete,0.0,81.4,0.0,no
+129512,Ground floor columns,TK_Complete,0.0,78.4,0.0,no
+129513,Ground floor slabs,TK_Complete,0.0,78.4,0.0,no
+129514,first floor columns,TK_Complete,0.0,78.4,0.0,no
+129515,First floor slab,TK_Complete,0.0,78.4,0.0,no
+129516,Second floor columns,TK_NotStart,1.0,79.0,0.6,no
+129517,Second floor slab,TK_NotStart,1.0,93.0,14.6,no
+129518,P.C footings,TK_Complete,0.0,57.0,0.0,no
+129519,R.c footings,TK_Complete,0.0,53.0,0.0,no
+129520,Ground floor columns,TK_Complete,0.0,50.0,0.0,no
+129521,Ground floor slabs,TK_Complete,0.0,50.0,0.0,no
+129522,first floor columns,TK_Complete,0.0,51.0,1.0,no
+129523,First floor slab,TK_NotStart,1.0,60.0,10.0,no
+129524,Second floor columns,TK_NotStart,1.0,81.0,31.0,no
+129525,Second floor slab,TK_NotStart,1.0,95.0,45.0,no
+129526,P.C footings,TK_NotStart,1.0,65.0,0.0,no
+129527,R.c footings,TK_Complete,0.0,62.0,0.0,no
+129528,Ground floor columns,TK_Complete,0.0,59.0,0.0,no
+129529,Ground floor slabs,TK_NotStart,1.0,57.0,0.0,no
+129530,first floor columns,TK_NotStart,1.0,57.0,0.0,no
+129531,First floor slab,TK_NotStart,1.0,59.0,0.0,no
+129532,Second floor columns,TK_NotStart,1.0,81.0,14.5,no
+129533,Second floor slab,TK_NotStart,1.0,95.0,28.5,no
+129534,P.C footings,TK_Complete,0.0,78.9,0.0,no
+129535,R.c footings,TK_Complete,0.0,74.9,0.0,no
+129536,Ground floor columns,TK_Complete,0.0,71.9,0.0,no
+129537,Ground floor slabs,TK_Complete,0.0,71.9,0.0,no
+129538,first floor columns,TK_Complete,0.0,69.9,0.0,no
+129539,First floor slab,TK_Complete,0.0,71.5,0.0,no
+129540,Second floor columns,TK_NotStart,1.0,77.0,0.0,no
+129541,Second floor slab,TK_NotStart,1.0,91.0,14.0,no
+129549,P.C footings,TK_Complete,0.0,71.5,0.0,no
+129550,R.c footings,TK_Complete,0.0,67.5,0.0,no
+129551,Ground floor columns,TK_Complete,0.0,64.65,0.0,no
+129552,Ground floor slabs,TK_Complete,0.0,67.0,0.0,no
+129553,first floor columns,TK_NotStart,1.0,73.0,0.0,no
+129554,First floor slab,TK_Complete,0.0,83.0,0.0,no
+129555,Second floor columns,TK_NotStart,1.0,81.0,0.0,no
+129556,Second floor slab,TK_NotStart,1.0,95.0,0.0,no
+129557,P.C footings,TK_Complete,0.0,71.5,0.0,no
+129558,R.c footings,TK_Complete,0.0,67.5,0.0,no
+129559,Ground floor columns,TK_Complete,0.0,64.65,0.0,no
+129560,Ground floor slabs,TK_Complete,0.0,67.0,0.0,no
+129561,first floor columns,TK_NotStart,1.0,73.0,0.0,no
+129562,First floor slab,TK_Complete,0.0,83.0,2.0,no
+129563,Second floor columns,TK_NotStart,1.0,81.0,0.0,no
+129564,Second floor slab,TK_NotStart,1.0,95.0,14.0,no
+129567,P.C footings,TK_Complete,0.0,21.9,0.0,no
+129568,R.c footings,TK_Complete,0.0,20.9,0.0,no
+129569,Ground floor columns,TK_NotStart,1.0,40.0,0.0,no
+129570,Ground floor slabs,TK_Complete,0.0,51.0,0.0,no
+129571,first floor columns,TK_NotStart,1.0,66.0,0.0,no
+129572,First floor slab,TK_NotStart,1.0,76.0,0.0,no
+129573,Second floor columns,TK_NotStart,1.0,89.0,0.0,no
+129574,Second floor slab,TK_NotStart,1.0,101.0,0.0,no
+129575,P.C footings,TK_Complete,0.0,8.0,0.0,no
+129576,R.c footings,TK_NotStart,1.0,3.0,0.0,no
+129577,Ground floor columns,TK_NotStart,1.0,45.0,0.0,no
+129578,Ground floor slabs,TK_NotStart,1.0,55.0,0.0,no
+129579,first floor columns,TK_NotStart,1.0,72.0,0.0,no
+129580,First floor slab,TK_NotStart,1.0,78.0,0.0,no
+129581,Second floor columns,TK_NotStart,1.0,86.0,0.0,no
+129582,Second floor slab,TK_NotStart,1.0,97.0,0.0,no
+129583,P.C footings,TK_NotStart,1.0,0.0,0.0,yes
+129584,R.c footings,TK_NotStart,1.0,3.0,0.0,no
+129585,Ground floor columns,TK_NotStart,1.0,17.0,0.0,no
+129586,Ground floor slabs,TK_NotStart,1.0,27.0,0.0,no
+129587,first floor columns,TK_NotStart,1.0,49.0,0.0,no
+129588,First floor slab,TK_NotStart,1.0,59.0,0.0,no
+129589,P.C footings,TK_Complete,0.0,21.9,0.0,no
+129590,R.c footings,TK_Complete,0.0,20.9,2.0,no
+129591,Ground floor columns,TK_NotStart,1.0,40.0,27.1,no
+129592,Ground floor slabs,TK_Complete,0.0,51.0,38.1,no
+129593,first floor columns,TK_NotStart,1.0,66.0,53.1,no
+129594,First floor slab,TK_NotStart,1.0,76.0,63.1,no
+129595,Second floor columns,TK_NotStart,1.0,89.0,76.1,no
+129596,Second floor slab,TK_NotStart,1.0,101.0,88.1,no
+129597,P.C footings,TK_NotStart,1.0,0.0,0.0,yes
+129598,R.c footings,TK_NotStart,1.0,3.0,3.0,no
+129599,Ground floor columns,TK_NotStart,1.0,17.0,17.0,no
+129600,Ground floor slabs,TK_NotStart,1.0,27.0,27.0,no
+129601,first floor columns,TK_NotStart,1.0,49.0,49.0,no
+129602,First floor slab,TK_NotStart,1.0,59.0,59.0,no
+129603,P.C footings,TK_NotStart,1.0,8.0,0.0,no
+129604,R.c footings,TK_NotStart,1.0,3.0,0.0,no
+129605,Ground floor columns,TK_NotStart,1.0,45.0,42.0,no
+129606,Ground floor slabs,TK_NotStart,1.0,55.0,52.0,no
+129607,first floor columns,TK_NotStart,1.0,72.0,69.0,no
+129608,First floor slab,TK_NotStart,1.0,78.0,75.0,no
+129609,Second floor columns,TK_NotStart,1.0,86.0,83.0,no
+129610,Second floor slab,TK_NotStart,1.0,97.0,94.0,no
+129611,Building 5,TK_Complete,0.0,108.3,0.0,no
+129612,Building 5,TK_Complete,0.0,108.3,0.0,no
+129635,R.C footings form work,TK_Complete,0.0,18.9,0.0,no
+129636,Columns form works,TK_NotStart,4.0,12.9,0.0,no
+129637,Slab form works,TK_NotStart,10.0,12.9,-0.0,no
+129638,Columns form works,TK_NotStart,6.0,12.9,0.0,no
+129639,Slab form works,TK_NotStart,10.0,12.9,0.0,no
+129640,Columns form works,TK_NotStart,6.0,12.9,0.0,no
+129641,Slab form works,TK_NotStart,10.0,12.9,0.0,no
+129642,Footing insulation,TK_NotStart,4.0,61.9,0.0,no
+129643,Water proofing membrane,TK_NotStart,5.0,12.9,0.0,no
+129644,Heat insulation,TK_NotStart,3.0,12.9,0.0,no
+129645,P.C  footings formwork,TK_Complete,0.0,21.9,0.0,no
+129646,Slab on grade work,TK_NotStart,3.0,61.9,0.0,no
+129647,Slopped plain concrete,TK_NotStart,2.0,12.9,0.0,no
+129648,Columns Pouring works,TK_NotStart,1.0,12.9,0.0,no
+129649,Columns Steel works,TK_NotStart,3.0,12.9,0.0,no
+129650,Columns Pouring works,TK_NotStart,1.0,12.9,0.0,no
+129651,Columns Steel works,TK_NotStart,3.0,12.9,0.0,no
+129652,Columns Pouring works,TK_NotStart,1.0,12.9,0.0,no
+129653,Columns Steel works,TK_NotStart,3.0,12.9,0.0,no
+129654,Slab steel works,TK_NotStart,4.0,12.9,0.0,no
+129655,Slab Pouring works,TK_NotStart,1.0,12.9,0.0,no
+129656,Slab steel works,TK_NotStart,4.0,12.9,0.0,no
+129657,Slab Pouring works,TK_NotStart,1.0,12.9,0.0,no
+129658,Slab steel works,TK_NotStart,4.0,12.9,0.0,no
+129659,Slab Pouring works,TK_NotStart,1.0,12.9,0.0,no
+129660,R.C footings Pouring works,TK_Complete,0.0,12.9,0.0,no
+129661,R.C footings steel works,TK_Complete,0.0,12.9,0.0,no
+129662,R.C footings form work,TK_NotStart,3.0,15.9,0.0,no
+129663,Columns form works,TK_NotStart,4.0,15.9,0.0,no
+129664,Slab form works,TK_NotStart,7.0,15.9,0.0,no
+129665,Columns form works,TK_NotStart,4.0,15.9,0.0,no
+129666,Slab form works,TK_NotStart,7.0,15.9,0.0,no
+129667,Columns form works,TK_NotStart,3.0,15.9,0.0,no
+129668,Slab form works,TK_NotStart,6.0,15.9,0.0,no
+129669,Footing insulation,TK_NotStart,3.0,47.9,0.0,no
+129670,Water proofing membrane,TK_NotStart,5.0,15.9,0.0,no
+129671,Heat insulation,TK_NotStart,3.0,15.9,0.0,no
+129672,P.C  footings formwork,TK_Active,1.5,15.9,0.0,no
+129673,Slab on grade work,TK_NotStart,2.0,47.9,0.0,no
+129674,Slopped plain concrete,TK_NotStart,2.0,15.9,0.0,no
+129675,Columns Pouring works,TK_NotStart,1.0,15.9,0.0,no
+129676,Columns Steel works,TK_NotStart,2.0,15.9,0.0,no
+129677,Columns Pouring works,TK_NotStart,1.0,15.9,0.0,no
+129678,Columns Steel works,TK_NotStart,2.0,15.9,0.0,no
+129679,Columns Pouring works,TK_NotStart,1.0,15.9,0.0,no
+129680,Columns Steel works,TK_NotStart,2.0,15.9,0.0,no
+129681,Slab steel works,TK_NotStart,3.0,15.9,0.0,no
+129682,Slab Pouring works,TK_NotStart,1.0,15.9,0.0,no
+129683,Slab steel works,TK_NotStart,3.0,15.9,0.0,no
+129684,Slab Pouring works,TK_NotStart,1.0,15.9,0.0,no
+129685,Slab steel works,TK_NotStart,3.0,15.9,0.0,no
+129686,Slab Pouring works,TK_NotStart,1.0,15.9,0.0,no
+129687,R.C footings Pouring works,TK_NotStart,1.0,15.9,0.0,no
+129688,R.C footings steel works,TK_NotStart,2.0,15.9,0.0,no
+129689,R.C footings form work,TK_Complete,0.0,81.4,0.0,no
+129690,Columns form works,TK_Complete,0.0,78.4,0.0,no
+129691,Slab form works,TK_Complete,0.0,78.4,0.0,no
+129692,Columns form works,TK_Complete,0.0,78.4,0.0,no
+129693,Slab form works,TK_Complete,0.0,78.4,0.0,no
+129694,Columns form works,TK_NotStart,8.0,78.4,0.0,no
+129695,Slab form works,TK_NotStart,15.0,78.4,0.0,no
+129696,Footing insulation,TK_NotStart,7.0,99.0,0.0,no
+129697,Water proofing membrane,TK_NotStart,7.0,78.4,0.0,no
+129698,Heat insulation,TK_NotStart,3.0,29.0,0.0,no
+129699,P.C  footings formwork,TK_Complete,0.0,85.4,0.0,no
+129700,Slab on grade work,TK_NotStart,5.0,99.0,0.0,no
+129701,Slopped plain concrete,TK_NotStart,3.0,29.0,0.0,no
+129702,Columns Pouring works,TK_Complete,0.0,78.4,0.0,no
+129703,Columns Steel works,TK_Complete,0.0,78.4,0.0,no
+129704,Columns Pouring works,TK_Complete,0.0,78.4,0.0,no
+129705,Columns Steel works,TK_Complete,0.0,78.4,0.0,no
+129706,Columns Pouring works,TK_NotStart,1.0,78.4,0.0,no
+129707,Columns Steel works,TK_NotStart,3.0,78.4,0.0,no
+129708,Slab steel works,TK_Complete,0.0,78.4,0.0,no
+129709,Slab Pouring works,TK_Complete,0.0,78.4,0.0,no
+129710,Slab steel works,TK_Active,4.0,78.4,0.0,no
+129711,Slab Pouring works,TK_Active,0.6,78.4,0.0,no
+129712,Slab steel works,TK_NotStart,4.0,78.4,0.0,no
+129713,Slab Pouring works,TK_NotStart,1.0,78.4,0.0,no
+129714,R.C footings Pouring works,TK_Complete,0.0,81.4,3.0,no
+129715,R.C footings steel works,TK_Complete,0.0,81.4,0.0,no
+129716,R.C footings form work,TK_Complete,0.0,53.0,0.0,no
+129717,Columns form works,TK_Complete,0.0,50.0,0.0,no
+129718,Slab form works,TK_Complete,0.0,50.0,0.0,no
+129719,Columns form works,TK_NotStart,4.0,50.0,0.0,no
+129720,Slab form works,TK_NotStart,15.0,50.0,0.0,no
+129721,Columns form works,TK_NotStart,8.0,50.0,0.0,no
+129722,Slab form works,TK_NotStart,15.0,50.0,0.0,no
+129723,Footing insulation,TK_NotStart,7.0,99.0,0.0,no
+129724,Water proofing membrane,TK_NotStart,7.0,50.0,0.0,no
+129725,Heat insulation,TK_NotStart,3.0,29.0,0.0,no
+129726,P.C  footings formwork,TK_Complete,0.0,57.0,0.0,no
+129727,Slab on grade work,TK_NotStart,5.0,99.0,0.0,no
+129728,Slopped plain concrete,TK_NotStart,3.0,29.0,0.0,no
+129729,Columns Pouring works,TK_Complete,0.0,50.0,0.0,no
+129730,Columns Steel works,TK_Complete,0.0,50.0,0.0,no
+129731,Columns Pouring works,TK_NotStart,1.0,50.0,0.0,no
+129732,Columns Steel works,TK_NotStart,3.0,50.0,0.0,no
+129733,Columns Pouring works,TK_NotStart,1.0,50.0,0.0,no
+129734,Columns Steel works,TK_NotStart,3.0,50.0,0.0,no
+129735,Slab steel works,TK_Complete,0.0,50.0,0.0,no
+129736,Slab Pouring works,TK_NotStart,1.0,50.0,0.0,no
+129737,Slab steel works,TK_NotStart,4.0,50.0,0.0,no
+129738,Slab Pouring works,TK_NotStart,1.0,50.0,0.0,no
+129739,Slab steel works,TK_NotStart,4.0,50.0,0.0,no
+129740,Slab Pouring works,TK_NotStart,1.0,50.0,0.0,no
+129741,R.C footings Pouring works,TK_Complete,0.0,53.0,3.0,no
+129742,R.C footings steel works,TK_Complete,0.0,53.0,0.0,no
+129743,R.C footings form work,TK_Complete,0.0,83.4,0.0,no
+129744,Columns form works,TK_Complete,0.0,80.4,0.0,no
+129745,Slab form works,TK_Complete,0.0,80.4,0.0,no
+129746,Columns form works,TK_Complete,0.0,78.4,0.0,no
+129747,Slab form works,TK_Complete,0.0,78.4,0.0,no
+129748,Columns form works,TK_NotStart,8.0,77.0,0.0,no
+129749,Slab form works,TK_NotStart,15.0,77.0,0.0,no
+129750,Footing insulation,TK_NotStart,7.0,99.0,0.0,no
+129751,Water proofing membrane,TK_NotStart,7.0,77.0,0.0,no
+129752,Heat insulation,TK_NotStart,3.0,29.0,0.0,no
+129753,P.C  footings formwork,TK_Complete,0.0,87.4,0.0,no
+129754,Slab on grade work,TK_NotStart,5.0,99.0,0.0,no
+129755,Slopped plain concrete,TK_NotStart,3.0,29.0,0.0,no
+129756,Columns Pouring works,TK_Complete,0.0,80.4,0.0,no
+129757,Columns Steel works,TK_Complete,0.0,80.4,0.0,no
+129758,Columns Pouring works,TK_Complete,0.0,78.4,0.0,no
+129759,Columns Steel works,TK_Complete,0.0,78.4,0.0,no
+129760,Columns Pouring works,TK_NotStart,1.0,77.0,0.0,no
+129761,Columns Steel works,TK_NotStart,3.0,77.0,0.0,no
+129762,Slab steel works,TK_Complete,0.0,80.4,0.0,no
+129763,Slab Pouring works,TK_Complete,0.0,80.4,2.0,no
+129764,Slab steel works,TK_Active,2.0,78.4,0.0,no
+129765,Slab Pouring works,TK_Active,0.6,78.4,1.4,no
+129766,Slab steel works,TK_NotStart,4.0,77.0,0.0,no
+129767,Slab Pouring works,TK_NotStart,1.0,77.0,0.0,no
+129768,R.C footings Pouring works,TK_Complete,0.0,83.4,3.0,no
+129769,R.C footings steel works,TK_Complete,0.0,83.4,0.0,no
+129770,R.C footings form work,TK_Complete,0.0,74.9,0.0,no
+129771,Columns form works,TK_Complete,0.0,71.9,0.0,no
+129772,Slab form works,TK_Complete,0.0,71.9,0.0,no
+129773,Columns form works,TK_Complete,0.0,69.9,0.0,no
+129774,Slab form works,TK_Active,4.5,69.9,0.0,no
+129775,Columns form works,TK_NotStart,8.0,69.9,0.0,no
+129776,Slab form works,TK_NotStart,15.0,69.9,0.0,no
+129777,Footing insulation,TK_NotStart,7.0,99.0,0.0,no
+129778,Water proofing membrane,TK_NotStart,7.0,69.9,0.0,no
+129779,Heat insulation,TK_NotStart,3.0,29.0,0.0,no
+129780,P.C  footings formwork,TK_Complete,0.0,78.9,0.0,no
+129781,Slab on grade work,TK_NotStart,5.0,99.0,0.0,no
+129782,Slopped plain concrete,TK_NotStart,3.0,29.0,0.0,no
+129783,Columns Pouring works,TK_Complete,0.0,71.9,0.0,no
+129784,Columns Steel works,TK_Complete,0.0,71.9,0.0,no
+129785,Columns Pouring works,TK_Active,0.3,69.9,0.0,no
+129786,Columns Steel works,TK_Active,0.3,69.9,0.0,no
+129787,Columns Pouring works,TK_NotStart,1.0,69.9,0.0,no
+129788,Columns Steel works,TK_NotStart,3.0,69.9,0.0,no
+129789,Slab steel works,TK_Complete,0.0,71.9,0.0,no
+129790,Slab Pouring works,TK_Complete,0.0,71.9,2.0,no
+129791,Slab steel works,TK_Active,2.0,69.9,0.0,no
+129792,Slab Pouring works,TK_NotStart,1.0,69.9,0.0,no
+129793,Slab steel works,TK_NotStart,4.0,69.9,0.0,no
+129794,Slab Pouring works,TK_NotStart,1.0,69.9,0.0,no
+129795,R.C footings Pouring works,TK_Complete,0.0,74.9,3.0,no
+129796,R.C footings steel works,TK_Complete,0.0,74.9,0.0,no
+129797,R.C footings form work,TK_NotStart,7.0,0.0,0.0,yes
+129798,Columns form works,TK_NotStart,4.0,0.0,0.0,yes
+129799,Slab form works,TK_NotStart,15.0,0.0,0.0,yes
+129800,Columns form works,TK_NotStart,4.0,0.0,0.0,yes
+129801,Slab form works,TK_NotStart,15.0,0.0,0.0,yes
+129802,Columns form works,TK_NotStart,8.0,0.0,0.0,yes
+129803,Slab form works,TK_NotStart,15.0,0.0,0.0,yes
+129804,Footing insulation,TK_NotStart,7.0,55.0,0.0,no
+129805,Water proofing membrane,TK_NotStart,7.0,0.0,0.0,yes
+129806,Heat insulation,TK_NotStart,3.0,0.0,0.0,yes
+129807,P.C  footings formwork,TK_NotStart,5.0,0.0,0.0,yes
+129808,Slab on grade work,TK_NotStart,5.0,55.0,0.0,no
+129809,Slopped plain concrete,TK_NotStart,3.0,0.0,0.0,yes
+129810,Columns Pouring works,TK_NotStart,1.0,0.0,0.0,yes
+129811,Columns Steel works,TK_NotStart,3.0,0.0,0.0,yes
+129812,Columns Pouring works,TK_NotStart,1.0,0.0,0.0,yes
+129813,Columns Steel works,TK_NotStart,3.0,0.0,0.0,yes
+129814,Columns Pouring works,TK_NotStart,1.0,0.0,0.0,yes
+129815,Columns Steel works,TK_NotStart,3.0,0.0,0.0,yes
+129816,Slab steel works,TK_NotStart,4.0,0.0,0.0,yes
+129817,Slab Pouring works,TK_NotStart,1.0,0.0,0.0,yes
+129818,Slab steel works,TK_NotStart,4.0,0.0,0.0,yes
+129819,Slab Pouring works,TK_NotStart,1.0,0.0,0.0,yes
+129820,Slab steel works,TK_NotStart,4.0,0.0,0.0,yes
+129821,Slab Pouring works,TK_NotStart,1.0,0.0,0.0,yes
+129822,R.C footings Pouring works,TK_NotStart,1.0,0.0,0.0,yes
+129823,R.C footings steel works,TK_NotStart,7.0,0.0,0.0,yes
+129824,R.C footings form work,TK_Complete,0.0,71.5,0.0,no
+129825,Columns form works,TK_Complete,0.0,68.5,0.0,no
+129826,Slab form works,TK_Complete,0.0,66.5,0.0,no
+129827,Columns form works,TK_Complete,0.0,66.5,0.0,no
+129828,Slab form works,TK_Active,7.5,66.5,0.0,no
+129829,Columns form works,TK_NotStart,8.0,66.5,0.0,no
+129830,Slab form works,TK_NotStart,15.0,66.5,0.0,no
+129831,Footing insulation,TK_NotStart,7.0,97.0,0.0,no
+129832,Water proofing membrane,TK_NotStart,7.0,66.5,0.0,no
+129833,Heat insulation,TK_NotStart,3.0,29.0,0.0,no
+129834,P.C  footings formwork,TK_Complete,0.0,74.5,0.0,no
+129835,Slab on grade work,TK_NotStart,5.0,97.0,0.0,no
+129836,Slopped plain concrete,TK_NotStart,3.0,29.0,0.0,no
+129837,Columns Pouring works,TK_Complete,0.0,68.5,2.0,no
+129838,Columns Steel works,TK_Complete,0.0,68.5,0.0,no
+129839,Columns Pouring works,TK_Complete,0.0,66.5,0.0,no
+129840,Columns Steel works,TK_Complete,0.0,66.5,0.0,no
+129841,Columns Pouring works,TK_NotStart,1.0,66.5,0.0,no
+129842,Columns Steel works,TK_NotStart,3.0,66.5,0.0,no
+129843,Slab steel works,TK_Complete,0.0,66.5,0.0,no
+129844,Slab Pouring works,TK_Complete,0.0,66.5,0.0,no
+129845,Slab steel works,TK_NotStart,4.0,66.5,0.0,no
+129846,Slab Pouring works,TK_NotStart,1.0,66.5,0.0,no
+129847,Slab steel works,TK_NotStart,4.0,66.5,0.0,no
+129848,Slab Pouring works,TK_NotStart,1.0,66.5,0.0,no
+129849,R.C footings Pouring works,TK_Complete,0.0,71.5,3.0,no
+129850,R.C footings steel works,TK_Complete,0.0,71.5,0.0,no
+129851,R.C footings form work,TK_Complete,0.0,62.0,0.0,no
+129852,Columns form works,TK_Complete,0.0,59.0,0.0,no
+129853,Slab form works,TK_Complete,0.0,57.0,0.0,no
+129854,Columns form works,TK_Complete,0.0,57.0,0.0,no
+129855,Slab form works,TK_NotStart,15.0,57.0,0.0,no
+129856,Columns form works,TK_NotStart,8.0,57.0,0.0,no
+129857,Slab form works,TK_NotStart,15.0,57.0,0.0,no
+129858,Footing insulation,TK_NotStart,7.0,97.0,0.0,no
+129859,Water proofing membrane,TK_NotStart,7.0,57.0,0.0,no
+129860,Heat insulation,TK_NotStart,3.0,29.0,0.0,no
+129861,P.C  footings formwork,TK_Complete,0.0,65.0,0.0,no
+129862,Slab on grade work,TK_NotStart,5.0,97.0,0.0,no
+129863,Slopped plain concrete,TK_NotStart,3.0,29.0,0.0,no
+129864,Columns Pouring works,TK_Complete,0.0,59.0,2.0,no
+129865,Columns Steel works,TK_Complete,0.0,59.0,0.0,no
+129866,Columns Pouring works,TK_NotStart,1.0,57.0,0.0,no
+129867,Columns Steel works,TK_Complete,0.0,57.0,0.0,no
+129868,Columns Pouring works,TK_NotStart,1.0,57.0,0.0,no
+129869,Columns Steel works,TK_NotStart,3.0,57.0,0.0,no
+129870,Slab steel works,TK_Complete,0.0,57.0,0.0,no
+129871,Slab Pouring works,TK_Complete,0.0,57.0,0.0,no
+129872,Slab steel works,TK_NotStart,4.0,57.0,0.0,no
+129873,Slab Pouring works,TK_NotStart,1.0,57.0,0.0,no
+129874,Slab steel works,TK_NotStart,4.0,57.0,0.0,no
+129875,Slab Pouring works,TK_NotStart,1.0,57.0,0.0,no
+129876,R.C footings Pouring works,TK_Complete,0.0,62.0,3.0,no
+129877,R.C footings steel works,TK_Complete,0.0,62.0,0.0,no
+129878,R.C footings form work,TK_Complete,0.0,86.0,0.0,no
+129879,Columns form works,TK_Complete,0.0,83.0,0.0,no
+129880,Slab form works,TK_Complete,0.0,83.0,0.0,no
+129881,Columns form works,TK_Complete,0.0,81.0,0.0,no
+129882,Slab form works,TK_Complete,0.0,81.0,0.0,no
+129883,Columns form works,TK_NotStart,8.0,81.0,0.0,no
+129884,Slab form works,TK_NotStart,15.0,81.0,0.0,no
+129885,Footing insulation,TK_NotStart,7.0,106.0,0.0,no
+129886,Water proofing membrane,TK_NotStart,7.0,81.0,0.0,no
+129887,Heat insulation,TK_NotStart,3.0,29.0,0.0,no
+129888,P.C  footings formwork,TK_Complete,0.0,90.0,0.0,no
+129889,Slab on grade work,TK_NotStart,5.0,106.0,0.0,no
+129890,Slopped plain concrete,TK_NotStart,3.0,29.0,0.0,no
+129891,Columns Pouring works,TK_Complete,0.0,83.0,0.0,no
+129892,Columns Steel works,TK_Complete,0.0,83.0,0.0,no
+129893,Columns Pouring works,TK_Complete,0.0,81.0,0.0,no
+129894,Columns Steel works,TK_Complete,0.0,81.0,0.0,no
+129895,Columns Pouring works,TK_NotStart,1.0,81.0,0.0,no
+129896,Columns Steel works,TK_NotStart,3.0,81.0,0.0,no
+129897,Slab steel works,TK_Complete,0.0,83.0,0.0,no
+129898,Slab Pouring works,TK_Complete,0.0,83.0,2.0,no
+129899,Slab steel works,TK_Complete,0.0,81.0,0.0,no
+129900,Slab Pouring works,TK_Complete,0.0,81.0,0.0,no
+129901,Slab steel works,TK_NotStart,4.0,81.0,0.0,no
+129902,Slab Pouring works,TK_NotStart,1.0,81.0,0.0,no
+129903,R.C footings Pouring works,TK_Complete,0.0,86.0,3.0,no
+129904,R.C footings steel works,TK_Complete,0.0,86.0,0.0,no
+129905,R.C footings form work,TK_Complete,0.0,33.5,0.0,no
+129906,Columns form works,TK_Active,0.75,33.5,0.0,no
+129907,Slab form works,TK_Active,3.0,33.5,0.0,no
+129908,Columns form works,TK_NotStart,4.0,33.5,0.0,no
+129909,Slab form works,TK_NotStart,7.0,33.5,0.0,no
+129910,Columns form works,TK_NotStart,5.0,33.5,0.0,no
+129911,Slab form works,TK_NotStart,7.0,33.5,0.0,no
+129912,Footing insulation,TK_NotStart,3.0,68.5,0.0,no
+129913,Water proofing membrane,TK_NotStart,3.0,33.5,0.0,no
+129914,Heat insulation,TK_NotStart,3.0,30.0,0.0,no
+129915,P.C  footings formwork,TK_Complete,0.0,33.5,0.0,no
+129916,Slab on grade work,TK_NotStart,3.0,68.5,0.0,no
+129917,Slopped plain concrete,TK_NotStart,2.0,30.0,0.0,no
+129918,Columns Pouring works,TK_Active,0.15,33.5,0.0,no
+129919,Columns Steel works,TK_Active,0.3,33.5,0.0,no
+129920,Columns Pouring works,TK_NotStart,1.0,33.5,0.0,no
+129921,Columns Steel works,TK_NotStart,3.0,33.5,0.0,no
+129922,Columns Pouring works,TK_NotStart,1.0,33.5,0.0,no
+129923,Columns Steel works,TK_NotStart,3.0,33.5,0.0,no
+129924,Slab steel works,TK_Active,2.0,33.5,0.0,no
+129925,Slab Pouring works,TK_NotStart,1.0,33.5,0.0,no
+129926,Slab steel works,TK_NotStart,4.0,33.5,0.0,no
+129927,Slab Pouring works,TK_NotStart,1.0,33.5,0.0,no
+129928,Slab steel works,TK_NotStart,4.0,33.5,0.0,no
+129929,Slab Pouring works,TK_NotStart,1.0,33.5,0.0,no
+129930,R.C footings Pouring works,TK_Active,0.15,33.5,0.0,no
+129931,R.C footings steel works,TK_Complete,0.0,33.5,0.0,no
+129932,R.C footings form work,TK_Complete,0.0,108.7,0.0,no
+129933,Columns&walls form works,TK_Complete,0.0,108.7,0.0,no
+129934,Slab form works,TK_Complete,0.0,108.7,0.0,no
+129935,Footing insulation,TK_NotStart,8.0,108.7,0.0,no
+129936,Water proofing membrane,TK_Active,2.8,85.2,0.0,no
+129937,Heat insulation,TK_NotStart,5.0,33.0,0.0,no
+129938,P.C  footings formwork,TK_Complete,0.0,111.7,0.0,no
+129939,Slopped plain concrete,TK_NotStart,7.0,33.0,0.0,no
+129940,Removing form work,TK_NotStart,5.0,108.7,0.0,no
+129941,R.C footings Pouring works,TK_Complete,0.0,108.7,0.0,no
+129942,R.C footings steel works,TK_Complete,0.0,108.7,0.0,no
+129943,Columns&walls pouring works,TK_Complete,0.0,108.7,0.0,no
+129944,Columns&walls Steel works,TK_Complete,0.0,108.7,0.0,no
+129945,Slab steel works,TK_Complete,0.0,108.7,0.0,no
+129946,Slab Pouring works,TK_Active,0.3,108.7,0.0,no
+129947,R.C footings form work,TK_Complete,0.0,120.4,0.0,no
+129948,Columns&walls form works,TK_Complete,0.0,120.4,0.0,no
+129949,Slab form works,TK_Complete,0.0,112.1,0.0,no
+129950,Footing insulation,TK_Active,1.6,112.1,0.0,no
+129951,Water proofing membrane,TK_Complete,0.0,113.7,0.0,no
+129952,Heat insulation,TK_NotStart,5.0,33.0,0.0,no
+129953,P.C  footings formwork,TK_Complete,0.0,123.4,0.0,no
+129954,Slopped plain concrete,TK_NotStart,7.0,33.0,0.0,no
+129955,Removing form work,TK_Complete,0.0,112.1,0.0,no
+129956,R.C footings Pouring works,TK_Complete,0.0,120.4,0.0,no
+129957,R.C footings steel works,TK_Complete,0.0,120.4,0.0,no
+129958,Columns&walls pouring works,TK_Complete,0.0,120.4,8.3,no
+129959,Columns&walls Steel works,TK_Complete,0.0,120.4,0.0,no
+129960,Slab steel works,TK_Complete,0.0,112.1,0.0,no
+129961,Slab Pouring works,TK_Complete,0.0,112.1,-0.0,no
+129962,R.C footings form work,TK_Complete,0.0,99.5,0.0,no
+129963,Columns&walls form works,TK_Complete,0.0,99.5,0.0,no
+129964,Slab form works,TK_Complete,0.0,99.5,0.0,no
+129965,Footing insulation,TK_NotStart,8.0,109.0,0.0,no
+129966,Water proofing membrane,TK_Complete,0.0,122.0,0.0,no
+129967,Heat insulation,TK_NotStart,5.0,33.0,0.0,no
+129968,P.C  footings formwork,TK_Complete,0.0,102.5,0.0,no
+129969,Slopped plain concrete,TK_NotStart,7.0,33.0,0.0,no
+129970,Removing form work,TK_NotStart,5.0,109.0,0.0,no
+129971,R.C footings Pouring works,TK_Complete,0.0,99.5,0.0,no
+129972,R.C footings steel works,TK_Complete,0.0,99.5,0.0,no
+129973,Columns&walls pouring works,TK_Complete,0.0,99.5,0.0,no
+129974,Columns&walls Steel works,TK_Complete,0.0,99.5,0.0,no
+129975,Slab steel works,TK_Complete,0.0,99.5,0.0,no
+129976,Slab Pouring works,TK_Complete,0.0,99.5,0.0,no
+129977,R.C footings form work,TK_Complete,0.0,120.4,0.0,no
+129978,Columns&walls form works,TK_Complete,0.0,120.4,0.0,no
+129979,Slab form works,TK_Complete,0.0,112.4,0.0,no
+129980,Footing insulation,TK_Active,1.6,112.4,0.0,no
+129981,Water proofing membrane,TK_Complete,0.0,114.0,0.0,no
+129982,Heat insulation,TK_NotStart,5.0,33.0,0.0,no
+129983,P.C  footings formwork,TK_Complete,0.0,123.4,0.0,no
+129984,Slopped plain concrete,TK_NotStart,7.0,33.0,0.0,no
+129985,Removing form work,TK_Complete,0.0,112.4,0.0,no
+129986,R.C footings Pouring works,TK_Complete,0.0,120.4,0.0,no
+129987,R.C footings steel works,TK_Complete,0.0,120.4,0.0,no
+129988,Columns&walls pouring works,TK_Complete,0.0,120.4,8.0,no
+129989,Columns&walls Steel works,TK_Complete,0.0,120.4,0.0,no
+129990,Slab steel works,TK_Complete,0.0,112.4,0.0,no
+129991,Slab Pouring works,TK_Complete,0.0,112.4,0.0,no
+129992,R.C footings form work,TK_Complete,0.0,108.3,0.0,no
+129993,Columns&walls form works,TK_Complete,0.0,108.3,0.0,no
+129994,Slab form works,TK_Complete,0.0,99.5,0.0,no
+129995,Footing insulation,TK_NotStart,8.0,99.5,0.0,no
+129996,Water proofing membrane,TK_NotStart,7.0,105.5,0.0,no
+129997,Heat insulation,TK_NotStart,5.0,33.0,0.0,no
+129998,P.C  footings formwork,TK_Complete,0.0,111.3,0.0,no
+129999,Slopped plain concrete,TK_NotStart,7.0,33.0,0.0,no
+130000,Removing form work,TK_NotStart,5.0,99.5,0.0,no
+130001,R.C footings Pouring works,TK_Complete,0.0,108.3,0.0,no
+130002,R.C footings steel works,TK_Complete,0.0,108.3,0.0,no
+130003,Columns&walls pouring works,TK_Active,0.2,108.3,8.8,no
+130004,Columns&walls Steel works,TK_Complete,0.0,108.3,0.0,no
+130005,Slab steel works,TK_Complete,0.0,99.5,0.0,no
+130006,Slab Pouring works,TK_Active,0.5,99.5,0.0,no
+130007,R.C footings form work,TK_NotStart,8.0,3.0,0.0,no
+130008,Columns form works,TK_NotStart,4.0,3.0,0.0,no
+130009,Slab form works,TK_NotStart,10.0,3.0,0.0,no
+130010,Columns form works,TK_NotStart,4.0,3.0,0.0,no
+130011,Slab form works,TK_NotStart,7.0,3.0,0.0,no
+130012,Columns form works,TK_NotStart,5.0,3.0,0.0,no
+130013,Slab form works,TK_NotStart,7.0,3.0,0.0,no
+130014,Footing insulation,TK_NotStart,7.0,35.0,0.0,no
+130015,Water proofing membrane,TK_NotStart,3.0,3.0,0.0,no
+130016,Heat insulation,TK_NotStart,3.0,3.0,0.0,no
+130017,P.C  footings formwork,TK_Complete,0.0,8.0,0.0,no
+130018,Slab on grade work,TK_NotStart,5.0,35.0,0.0,no
+130019,Slopped plain concrete,TK_NotStart,3.0,3.0,0.0,no
+130020,Columns Pouring works,TK_NotStart,1.0,3.0,0.0,no
+130021,Columns Steel works,TK_NotStart,3.0,3.0,0.0,no
+130022,Columns Pouring works,TK_NotStart,1.0,3.0,0.0,no
+130023,Columns Steel works,TK_NotStart,3.0,3.0,0.0,no
+130024,Columns Pouring works,TK_NotStart,1.0,3.0,0.0,no
+130025,Columns Steel works,TK_NotStart,3.0,3.0,0.0,no
+130026,Slab steel works,TK_NotStart,4.0,3.0,0.0,no
+130027,Slab Pouring works,TK_NotStart,1.0,3.0,0.0,no
+130028,Slab steel works,TK_NotStart,4.0,3.0,0.0,no
+130029,Slab Pouring works,TK_NotStart,1.0,3.0,0.0,no
+130030,Slab steel works,TK_NotStart,4.0,3.0,0.0,no
+130031,Slab Pouring works,TK_NotStart,1.0,3.0,0.0,no
+130032,R.C footings Pouring works,TK_NotStart,1.0,3.0,0.0,no
+130033,R.C footings steel works,TK_NotStart,7.0,3.0,0.0,no
+130034,P.C  footings concrete pouring,TK_Complete,0.0,111.3,3.0,no
+130035,Engineer Release Pouring,TK_Complete,0.0,111.3,0.0,no
+130036,Engineer Release Pouring,TK_Complete,0.0,123.4,0.0,no
+130037,P.C  footings concrete pouring,TK_Complete,0.0,123.4,3.0,no
+130038,Engineer Release Pouring,TK_Complete,0.0,102.5,0.0,no
+130039,Engineer Release Pouring,TK_Complete,0.0,123.4,0.0,no
+130040,Engineer Release Pouring,TK_Complete,0.0,111.7,0.0,no
+130041,Engineer Release Pouring,TK_Complete,0.0,8.0,0.0,no
+130042,Engineer Release Pouring,TK_Complete,0.0,33.5,0.0,no
+130043,Engineer Release Pouring,TK_Complete,0.0,90.0,0.0,no
+130044,Engineer Release Pouring,TK_Complete,0.0,65.0,0.0,no
+130045,Engineer Release Pouring,TK_Complete,0.0,74.5,0.0,no
+130046,Engineer Release Pouring,TK_NotStart,1.0,0.0,0.0,yes
+130047,Engineer Release Pouring,TK_Complete,0.0,78.9,0.0,no
+130048,Engineer Release Pouring,TK_Complete,0.0,87.4,0.0,no
+130049,Engineer Release Pouring,TK_Complete,0.0,57.0,0.0,no
+130050,Engineer Release Pouring,TK_Complete,0.0,85.4,0.0,no
+130051,Engineer Release Pouring,TK_Complete,0.0,15.9,0.0,no
+130052,Engineer Release Pouring,TK_Complete,0.0,21.9,3.0,no
+130053,P.C  footings concrete pouring,TK_Complete,0.0,102.5,3.0,no
+130054,P.C  footings concrete pouring,TK_Complete,0.0,123.4,3.0,no
+130055,P.C  footings concrete pouring,TK_Complete,0.0,111.7,3.0,no
+130056,P.C  footings concrete pouring,TK_Complete,0.0,8.0,5.0,no
+130057,P.C  footings concrete pouring,TK_Complete,0.0,33.5,0.0,no
+130058,P.C  footings concrete pouring,TK_Complete,0.0,90.0,4.0,no
+130059,P.C  footings concrete pouring,TK_Complete,0.0,65.0,3.0,no
+130060,P.C  footings concrete pouring,TK_Complete,0.0,74.5,3.0,no
+130061,P.C  footings concrete pouring,TK_NotStart,1.0,0.0,0.0,yes
+130062,P.C  footings concrete pouring,TK_Complete,0.0,78.9,4.0,no
+130063,P.C  footings concrete pouring,TK_Complete,0.0,87.4,4.0,no
+130064,P.C  footings concrete pouring,TK_Complete,0.0,57.0,4.0,no
+130065,P.C  footings concrete pouring,TK_Complete,0.0,85.4,4.0,no
+130066,P.C  footings concrete pouring,TK_Active,0.5,15.9,0.0,no
+130067,P.C  footings concrete pouring,TK_Complete,0.0,18.9,0.0,no
+130068,Engineer Release Pouring,TK_NotStart,1.0,61.9,0.0,no
+130069,Slab on grade Concrete Pouring,TK_NotStart,1.0,61.9,61.9,no
+130070,Engineer Release Pouring,TK_NotStart,1.0,47.9,0.0,no
+130071,Engineer Release Pouring,TK_NotStart,1.0,99.0,0.0,no
+130072,Engineer Release Pouring,TK_NotStart,1.0,99.0,0.0,no
+130073,Engineer Release Pouring,TK_NotStart,1.0,99.0,0.0,no
+130074,Engineer Release Pouring,TK_NotStart,1.0,99.0,0.0,no
+130075,Engineer Release Pouring,TK_NotStart,1.0,55.0,0.0,no
+130076,Engineer Release Pouring,TK_NotStart,1.0,97.0,0.0,no
+130077,Engineer Release Pouring,TK_NotStart,1.0,97.0,0.0,no
+130078,Engineer Release Pouring,TK_NotStart,1.0,106.0,0.0,no
+130079,Engineer Release Pouring,TK_NotStart,1.0,68.5,0.0,no
+130080,Engineer Release Pouring,TK_NotStart,1.0,35.0,0.0,no
+130081,Slab on grade Concrete Pouring,TK_NotStart,1.0,47.9,47.9,no
+130082,Slab on grade Concrete Pouring,TK_NotStart,1.0,99.0,99.0,no
+130083,Slab on grade Concrete Pouring,TK_NotStart,1.0,99.0,99.0,no
+130084,Slab on grade Concrete Pouring,TK_NotStart,1.0,99.0,99.0,no
+130085,Slab on grade Concrete Pouring,TK_NotStart,1.0,99.0,99.0,no
+130086,Slab on grade Concrete Pouring,TK_NotStart,1.0,55.0,55.0,no
+130087,Slab on grade Concrete Pouring,TK_NotStart,1.0,97.0,97.0,no
+130088,Slab on grade Concrete Pouring,TK_NotStart,1.0,97.0,97.0,no
+130089,Slab on grade Concrete Pouring,TK_NotStart,1.0,106.0,106.0,no
+130090,Slab on grade Concrete Pouring,TK_NotStart,1.0,68.5,68.5,no
+130091,Slab on grade Concrete Pouring,TK_NotStart,1.0,35.0,35.0,no
+130092,Engineer inspection & approval formwork,TK_Complete,0.0,18.9,6.0,no
+130093,Engineer inspection & approval steel work,TK_Complete,0.0,12.9,0.0,no
+130094,Columns form works ISPECTION,TK_NotStart,1.0,12.9,0.0,no
+130095,Columns Steel works ISPECTION,TK_NotStart,1.0,12.9,0.0,no
+130096,Columns form works ISPECTION,TK_NotStart,1.0,12.9,0.0,no
+130097,Columns form works ISPECTION,TK_NotStart,1.0,12.9,0.0,no
+130098,Columns form works ISPECTION,TK_NotStart,1.0,15.9,0.0,no
+130099,Columns form works ISPECTION,TK_NotStart,1.0,15.9,0.0,no
+130100,Columns form works ISPECTION,TK_NotStart,1.0,15.9,0.0,no
+130101,Columns form works ISPECTION,TK_Complete,0.0,78.4,0.0,no
+130102,Columns form works ISPECTION,TK_Complete,0.0,78.4,0.0,no
+130103,Columns form works ISPECTION,TK_NotStart,1.0,78.4,0.0,no
+130104,Columns form works ISPECTION,TK_Complete,0.0,50.0,0.0,no
+130105,Columns form works ISPECTION,TK_NotStart,1.0,50.0,0.0,no
+130106,Columns form works ISPECTION,TK_NotStart,1.0,50.0,0.0,no
+130107,Columns form works ISPECTION,TK_Complete,0.0,80.4,0.0,no
+130108,Columns form works ISPECTION,TK_Complete,0.0,78.4,0.0,no
+130109,Columns form works ISPECTION,TK_NotStart,1.0,77.0,0.0,no
+130110,Columns form works ISPECTION,TK_Complete,0.0,71.9,0.0,no
+130111,Columns form works ISPECTION,TK_Complete,0.0,69.9,0.0,no
+130112,Columns form works ISPECTION,TK_NotStart,1.0,69.9,0.0,no
+130113,Columns form works ISPECTION,TK_NotStart,1.0,0.0,0.0,yes
+130114,Columns form works ISPECTION,TK_NotStart,1.0,0.0,0.0,yes
+130115,Columns form works ISPECTION,TK_NotStart,1.0,0.0,0.0,yes
+130116,Columns form works ISPECTION,TK_Complete,0.0,68.5,0.0,no
+130117,Columns form works ISPECTION,TK_Complete,0.0,66.5,0.0,no
+130118,Columns form works ISPECTION,TK_NotStart,1.0,66.5,0.0,no
+130119,Columns form works ISPECTION,TK_Complete,0.0,59.0,0.0,no
+130120,Engineer Release Pouring,TK_Complete,0.0,12.9,0.0,no
+130121,Engineer Release Pouring,TK_NotStart,1.0,12.9,0.0,no
+130122,Slab form works inspection,TK_NotStart,1.0,12.9,0.0,no
+130123,Slab steel works inspection,TK_NotStart,1.0,12.9,0.0,no
+130124,Engineer Release Pouring,TK_NotStart,1.0,12.9,0.0,no
+130125,Columns steel works ISPECTION,TK_NotStart,1.0,12.9,0.0,no
+130126,Engineer Release Pouring,TK_NotStart,1.0,12.9,0.0,no
+130127,Engineer Release Pouring,TK_NotStart,1.0,12.9,0.0,no
+130128,Slab form works inspection,TK_NotStart,1.0,12.9,0.0,no
+130129,Slab steel works inspection,TK_NotStart,1.0,12.9,0.0,no
+130130,Columns steel works ISPECTION,TK_NotStart,1.0,12.9,0.0,no
+130131,Engineer Release Pouring,TK_NotStart,1.0,12.9,0.0,no
+130132,Engineer Release Pouring,TK_NotStart,1.0,12.9,0.0,no
+130133,Slab form works inspection,TK_NotStart,1.0,12.9,0.0,no
+130134,Slab steel works inspection,TK_NotStart,1.0,12.9,0.0,no
+130135,Columns steel works ISPECTION,TK_NotStart,1.0,15.9,0.0,no
+130136,Engineer Release Pouring,TK_NotStart,1.0,15.9,0.0,no
+130137,Engineer Release Pouring,TK_NotStart,1.0,15.9,0.0,no
+130138,Slab form works inspection,TK_NotStart,1.0,15.9,0.0,no
+130139,Slab steel works inspection,TK_NotStart,1.0,15.9,0.0,no
+130140,Columns steel works ISPECTION,TK_NotStart,1.0,15.9,0.0,no
+130141,Engineer Release Pouring,TK_NotStart,1.0,63.9,63.9,no
+130142,Engineer Release Pouring,TK_NotStart,1.0,50.9,50.9,no
+130143,Slab form works inspection,TK_NotStart,1.0,15.9,0.0,no
+130144,Slab steel works inspection,TK_NotStart,1.0,15.9,0.0,no
+130145,Columns steel works ISPECTION,TK_NotStart,1.0,15.9,0.0,no
+130146,Engineer Release Pouring,TK_NotStart,1.0,42.9,42.9,no
+130147,Engineer Release Pouring,TK_NotStart,1.0,30.9,30.9,no
+130148,Slab form works inspection,TK_NotStart,1.0,15.9,0.0,no
+130149,Slab steel works inspection,TK_NotStart,1.0,15.9,0.0,no
+130150,Columns steel works ISPECTION,TK_Complete,0.0,78.4,0.0,no
+130151,Engineer Release Pouring,TK_Complete,0.0,136.0,136.0,no
+130152,Engineer Release Pouring,TK_Complete,0.0,136.0,136.0,no
+130153,Slab form works inspection,TK_Complete,0.0,78.4,0.0,no
+130154,Slab steel works inspection,TK_Complete,0.0,78.4,0.0,no
+130155,Columns steel works ISPECTION,TK_Complete,0.0,78.4,0.0,no
+130156,Engineer Release Pouring,TK_Complete,0.0,136.0,136.0,no
+130157,Engineer Release Pouring,TK_Complete,0.0,132.0,132.0,no
+130158,Slab form works inspection,TK_Complete,0.0,78.4,0.0,no
+130159,Slab steel works inspection,TK_Complete,0.0,78.4,0.0,no
+130160,Columns steel works ISPECTION,TK_NotStart,1.0,78.4,0.0,no
+130161,Engineer Release Pouring,TK_NotStart,1.0,118.4,118.4,no
+130162,Engineer Release Pouring,TK_NotStart,1.0,96.4,96.4,no
+130163,Slab form works inspection,TK_NotStart,1.0,78.4,0.0,no
+130164,Slab steel works inspection,TK_NotStart,1.0,78.4,0.0,no
+130165,Columns steel works ISPECTION,TK_Complete,0.0,50.0,0.0,no
+130166,Engineer Release Pouring,TK_Complete,0.0,136.0,136.0,no
+130167,Engineer Release Pouring,TK_NotStart,1.0,135.0,135.0,no
+130168,Slab form works inspection,TK_Complete,0.0,50.0,0.0,no
+130169,Slab steel works inspection,TK_Complete,0.0,50.0,0.0,no
+130170,Columns steel works ISPECTION,TK_NotStart,1.0,50.0,0.0,no
+130171,Engineer Release Pouring,TK_NotStart,1.0,126.0,126.0,no
+130172,Engineer Release Pouring,TK_NotStart,1.0,104.0,104.0,no
+130173,Slab form works inspection,TK_NotStart,1.0,50.0,0.0,no
+130174,Slab steel works inspection,TK_NotStart,1.0,50.0,0.0,no
+130175,Columns steel works ISPECTION,TK_NotStart,1.0,50.0,0.0,no
+130176,Engineer Release Pouring,TK_NotStart,1.0,90.0,90.0,no
+130177,Engineer Release Pouring,TK_NotStart,1.0,68.0,68.0,no
+130178,Slab form works inspection,TK_NotStart,1.0,50.0,0.0,no
+130179,Slab steel works inspection,TK_NotStart,1.0,50.0,0.0,no
+130180,Columns steel works ISPECTION,TK_Complete,0.0,80.4,0.0,no
+130181,Engineer Release Pouring,TK_Complete,0.0,136.0,136.0,no
+130182,Engineer Release Pouring,TK_Complete,0.0,136.0,136.0,no
+130183,Slab form works inspection,TK_Complete,0.0,80.4,0.0,no
+130184,Slab steel works inspection,TK_Complete,0.0,80.4,0.0,no
+130185,Columns steel works ISPECTION,TK_Complete,0.0,78.4,0.0,no
+130186,Engineer Release Pouring,TK_Complete,0.0,134.0,134.0,no
+130187,Engineer Release Pouring,TK_Complete,0.0,132.0,132.0,no
+130188,Slab form works inspection,TK_Complete,0.0,78.4,0.0,no
+130189,Slab steel works inspection,TK_Complete,0.0,78.4,0.0,no
+130190,Columns steel works ISPECTION,TK_NotStart,1.0,77.0,0.0,no
+130191,Engineer Release Pouring,TK_NotStart,1.0,117.0,117.0,no
+130192,Engineer Release Pouring,TK_NotStart,1.0,95.0,95.0,no
+130193,Slab form works inspection,TK_NotStart,1.0,77.0,0.0,no
+130194,Slab steel works inspection,TK_NotStart,1.0,77.0,0.0,no
+130195,Columns steel works ISPECTION,TK_Complete,0.0,71.9,0.0,no
+130196,Engineer Release Pouring,TK_Complete,0.0,136.0,136.0,no
+130197,Engineer Release Pouring,TK_Complete,0.0,136.0,136.0,no
+130198,Slab form works inspection,TK_Complete,0.0,71.9,0.0,no
+130199,Slab steel works inspection,TK_Complete,0.0,71.9,0.0,no
+130200,Columns steel works ISPECTION,TK_NotStart,1.0,69.9,0.0,no
+130201,Engineer Release Pouring,TK_NotStart,1.0,132.7,132.7,no
+130202,Engineer Release Pouring,TK_NotStart,1.0,123.9,123.9,no
+130203,Slab form works inspection,TK_NotStart,1.0,69.9,0.0,no
+130204,Slab steel works inspection,TK_NotStart,1.0,69.9,0.0,no
+130205,Columns steel works ISPECTION,TK_NotStart,1.0,69.9,0.0,no
+130206,Engineer Release Pouring,TK_NotStart,1.0,109.9,109.9,no
+130207,Engineer Release Pouring,TK_NotStart,1.0,87.9,87.9,no
+130208,Slab form works inspection,TK_NotStart,1.0,69.9,0.0,no
+130209,Slab steel works inspection,TK_NotStart,1.0,69.9,0.0,no
+130210,Columns steel works ISPECTION,TK_NotStart,1.0,0.0,0.0,yes
+130211,Engineer Release Pouring,TK_NotStart,1.0,108.0,108.0,no
+130212,Engineer Release Pouring,TK_NotStart,1.0,86.0,86.0,no
+130213,Slab form works inspection,TK_NotStart,1.0,0.0,0.0,yes
+130214,Slab steel works inspection,TK_NotStart,1.0,0.0,0.0,yes
+130215,Columns steel works ISPECTION,TK_NotStart,1.0,0.0,0.0,yes
+130216,Engineer Release Pouring,TK_NotStart,1.0,76.0,76.0,no
+130217,Engineer Release Pouring,TK_NotStart,1.0,54.0,54.0,no
+130218,Slab form works inspection,TK_NotStart,1.0,0.0,0.0,yes
+130219,Slab steel works inspection,TK_NotStart,1.0,0.0,0.0,yes
+130220,Columns steel works ISPECTION,TK_NotStart,1.0,0.0,0.0,yes
+130221,Engineer Release Pouring,TK_NotStart,1.0,40.0,40.0,no
+130222,Engineer Release Pouring,TK_NotStart,1.0,18.0,18.0,no
+130223,Slab form works inspection,TK_NotStart,1.0,0.0,0.0,yes
+130224,Slab steel works inspection,TK_NotStart,1.0,0.0,0.0,yes
+130225,Columns steel works ISPECTION,TK_Complete,0.0,68.5,0.0,no
+130226,Engineer Release Pouring,TK_Complete,0.0,136.0,136.0,no
+130227,Engineer Release Pouring,TK_Complete,0.0,134.0,134.0,no
+130228,Slab form works inspection,TK_Complete,0.0,66.5,0.0,no
+130229,Slab steel works inspection,TK_Complete,0.0,66.5,0.0,no
+130230,Columns steel works ISPECTION,TK_Complete,0.0,66.5,0.0,no
+130231,Engineer Release Pouring,TK_Complete,0.0,134.0,134.0,no
+130232,Engineer Release Pouring,TK_NotStart,1.0,120.5,120.5,no
+130233,Slab form works inspection,TK_NotStart,1.0,66.5,0.0,no
+130234,Slab steel works inspection,TK_NotStart,1.0,66.5,0.0,no
+130235,Columns steel works ISPECTION,TK_NotStart,1.0,66.5,0.0,no
+130236,Engineer Release Pouring,TK_NotStart,1.0,106.5,106.5,no
+130237,Engineer Release Pouring,TK_NotStart,1.0,84.5,84.5,no
+130238,Slab form works inspection,TK_NotStart,1.0,66.5,0.0,no
+130239,Slab steel works inspection,TK_NotStart,1.0,66.5,0.0,no
+130240,Columns steel works ISPECTION,TK_Complete,0.0,59.0,0.0,no
+130241,Engineer Release Pouring,TK_Complete,0.0,136.0,136.0,no
+130242,Engineer Release Pouring,TK_NotStart,1.0,133.0,133.0,no
+130243,Slab form works inspection,TK_Complete,0.0,57.0,0.0,no
+130244,Slab steel works inspection,TK_Complete,0.0,57.0,0.0,no
+130245,Columns form works ISPECTION,TK_Complete,0.0,57.0,0.0,no
+130246,Columns steel works ISPECTION,TK_NotStart,1.0,57.0,0.0,no
+130247,Engineer Release Pouring,TK_NotStart,1.0,133.0,133.0,no
+130248,Engineer Release Pouring,TK_NotStart,1.0,111.0,111.0,no
+130249,Slab form works inspection,TK_NotStart,1.0,57.0,0.0,no
+130250,Slab steel works inspection,TK_NotStart,1.0,57.0,0.0,no
+130251,Columns form works ISPECTION,TK_NotStart,1.0,57.0,0.0,no
+130252,Columns steel works ISPECTION,TK_NotStart,1.0,57.0,0.0,no
+130253,Engineer Release Pouring,TK_NotStart,1.0,97.0,97.0,no
+130254,Engineer Release Pouring,TK_NotStart,1.0,75.0,75.0,no
+130255,Slab form works inspection,TK_NotStart,1.0,57.0,0.0,no
+130256,Slab steel works inspection,TK_NotStart,1.0,57.0,0.0,no
+130257,Columns form works ISPECTION,TK_Complete,0.0,83.0,0.0,no
+130258,Columns steel works ISPECTION,TK_Complete,0.0,83.0,0.0,no
+130259,Engineer Release Pouring,TK_Complete,0.0,136.0,136.0,no
+130260,Engineer Release Pouring,TK_Complete,0.0,136.0,136.0,no
+130261,Slab form works inspection,TK_Complete,0.0,83.0,0.0,no
+130262,Slab steel works inspection,TK_Complete,0.0,83.0,0.0,no
+130263,Columns form works ISPECTION,TK_Complete,0.0,81.0,0.0,no
+130264,Columns steel works ISPECTION,TK_Complete,0.0,81.0,0.0,no
+130265,Engineer Release Pouring,TK_Complete,0.0,134.0,134.0,no
+130266,Engineer Release Pouring,TK_Complete,0.0,134.0,134.0,no
+130267,Slab form works inspection,TK_Complete,0.0,81.0,0.0,no
+130268,Slab steel works inspection,TK_Complete,0.0,81.0,0.0,no
+130269,Columns form works ISPECTION,TK_NotStart,1.0,81.0,0.0,no
+130270,Columns steel works ISPECTION,TK_NotStart,1.0,81.0,0.0,no
+130271,Engineer Release Pouring,TK_NotStart,1.0,121.0,121.0,no
+130272,Engineer Release Pouring,TK_NotStart,1.0,99.0,99.0,no
+130273,Slab form works inspection,TK_NotStart,1.0,81.0,0.0,no
+130274,Slab steel works inspection,TK_NotStart,1.0,81.0,0.0,no
+130275,Columns form works ISPECTION,TK_Active,1.0,33.5,0.0,no
+130276,Columns steel works ISPECTION,TK_Active,0.15,33.5,0.0,no
+130277,Engineer Release Pouring,TK_NotStart,1.0,101.8,101.8,no
+130278,Engineer Release Pouring,TK_NotStart,1.0,95.5,95.5,no
+130279,Slab form works inspection,TK_NotStart,1.0,33.5,0.0,no
+130280,Slab steel works inspection,TK_NotStart,1.0,33.5,0.0,no
+130281,Columns form works ISPECTION,TK_NotStart,1.0,33.5,0.0,no
+130282,Columns steel works ISPECTION,TK_NotStart,1.0,33.5,0.0,no
+130283,Engineer Release Pouring,TK_NotStart,1.0,85.5,85.5,no
+130284,Engineer Release Pouring,TK_NotStart,1.0,71.5,71.5,no
+130285,Slab form works inspection,TK_NotStart,1.0,33.5,0.0,no
+130286,Slab steel works inspection,TK_NotStart,1.0,33.5,0.0,no
+130287,Columns form works ISPECTION,TK_NotStart,1.0,33.5,0.0,no
+130288,Columns steel works ISPECTION,TK_NotStart,1.0,33.5,0.0,no
+130289,Engineer Release Pouring,TK_NotStart,1.0,60.5,60.5,no
+130290,Engineer Release Pouring,TK_NotStart,1.0,46.5,46.5,no
+130291,Slab form works inspection,TK_NotStart,1.0,33.5,0.0,no
+130292,Slab steel works inspection,TK_NotStart,1.0,33.5,0.0,no
+130293,Columns form works ISPECTION,TK_NotStart,1.0,3.0,0.0,no
+130294,Columns steel works ISPECTION,TK_NotStart,1.0,3.0,0.0,no
+130295,Engineer Release Pouring,TK_NotStart,1.0,83.0,83.0,no
+130296,Engineer Release Pouring,TK_NotStart,1.0,66.0,66.0,no
+130297,Slab form works inspection,TK_NotStart,1.0,3.0,0.0,no
+130298,Slab steel works inspection,TK_NotStart,1.0,3.0,0.0,no
+130299,Columns form works ISPECTION,TK_NotStart,1.0,3.0,0.0,no
+130300,Columns steel works ISPECTION,TK_NotStart,1.0,3.0,0.0,no
+130301,Engineer Release Pouring,TK_NotStart,1.0,56.0,56.0,no
+130302,Engineer Release Pouring,TK_NotStart,1.0,42.0,42.0,no
+130303,Slab form works inspection,TK_NotStart,1.0,3.0,0.0,no
+130304,Slab steel works inspection,TK_NotStart,1.0,3.0,0.0,no
+130305,Columns form works ISPECTION,TK_NotStart,1.0,3.0,0.0,no
+130306,Columns steel works ISPECTION,TK_NotStart,1.0,3.0,0.0,no
+130307,Engineer Release Pouring,TK_NotStart,1.0,31.0,31.0,no
+130308,Engineer Release Pouring,TK_NotStart,1.0,17.0,17.0,no
+130309,Slab form works inspection,TK_NotStart,1.0,3.0,0.0,no
+130310,Slab steel works inspection,TK_NotStart,1.0,3.0,0.0,no
+130311,ColColumns&walls form works inspection,TK_Complete,0.0,108.7,0.0,no
+130312,Columns&walls steel works inspection,TK_Complete,0.0,108.7,0.0,no
+130313,Engineer Release Pouring,TK_Complete,0.0,138.0,138.0,no
+130314,Engineer Release Pouring,TK_Complete,0.0,138.0,138.0,no
+130315,Slab form works inspection,TK_Complete,0.0,108.7,0.0,no
+130316,Slab steel works inspection,TK_Complete,0.0,108.7,0.0,no
+130317,ColColumns&walls form works inspection,TK_Complete,0.0,120.4,0.0,no
+130318,Columns&walls steel works inspection,TK_Complete,0.0,120.4,0.0,no
+130319,Engineer Release Pouring,TK_Complete,0.0,138.0,138.0,no
+130320,Engineer Release Pouring,TK_Complete,0.0,129.7,129.7,no
+130321,Slab form works inspection,TK_Complete,0.0,112.1,0.0,no
+130322,Slab steel works inspection,TK_Complete,0.0,112.1,0.0,no
+130323,ColColumns&walls form works inspection,TK_Complete,0.0,99.5,0.0,no
+130324,Columns &walls steel works ISPECTION,TK_Complete,0.0,99.5,0.0,no
+130325,Engineer Release Pouring,TK_Complete,0.0,138.0,138.0,no
+130326,Engineer Release Pouring,TK_Complete,0.0,138.0,138.0,no
+130327,Slab form works inspection,TK_Complete,0.0,99.5,0.0,no
+130328,Slab steel works inspection,TK_Complete,0.0,99.5,0.0,no
+130329,ColColumns&walls form works inspection,TK_Complete,0.0,120.4,0.0,no
+130330,Columns&walls steel works inspection,TK_Complete,0.0,120.4,0.0,no
+130331,Engineer Release Pouring,TK_Complete,0.0,138.0,138.0,no
+130332,Engineer Release Pouring,TK_Complete,0.0,130.0,130.0,no
+130333,Slab form works inspection,TK_Complete,0.0,112.4,0.0,no
+130334,Slab steel works inspection,TK_Complete,0.0,112.4,0.0,no
+130335,ColColumns&walls form works inspection,TK_Complete,0.0,108.3,0.0,no
+130336,Columns&walls steel works inspection,TK_Complete,0.0,108.3,0.0,no
+130337,Engineer Release Pouring,TK_Complete,0.0,138.0,138.0,no
+130338,Engineer Release Pouring,TK_Complete,0.0,129.0,129.0,no
+130339,Slab form works inspection,TK_Complete,0.0,99.5,0.0,no
+130340,Slab steel works inspection,TK_Complete,0.0,99.5,0.0,no
+130341,Engineer inspection&approval for water proofing,TK_NotStart,1.0,105.5,72.5,no
+130342,Engineer inspection&approval for Heat insulation,TK_NotStart,1.0,33.0,0.0,no
+130343,Engineer inspection&approval for Footing insulation,TK_NotStart,1.0,99.5,99.5,no
+130344,Engineer Release Pouring,TK_NotStart,1.0,34.0,34.0,no
+130345,Engineer inspection&approval for Slopped P.C,TK_NotStart,1.0,33.0,0.0,no
+130346,Engineer inspection&approval for water proofing,TK_NotStart,1.0,114.0,81.0,no
+130347,Engineer inspection&approval for Heat insulation,TK_NotStart,1.0,33.0,0.0,no
+130348,Engineer inspection&approval for Footing insulation,TK_NotStart,1.0,112.4,112.4,no
+130349,Engineer Release Pouring,TK_NotStart,1.0,34.0,34.0,no
+130350,Engineer inspection&approval for Slopped P.C,TK_NotStart,1.0,33.0,0.0,no
+130351,Engineer inspection&approval for water proofing,TK_NotStart,1.0,122.0,89.0,no
+130352,Engineer inspection&approval for Heat insulation,TK_NotStart,1.0,33.0,0.0,no
+130353,Engineer inspection&approval for Footing insulation,TK_NotStart,1.0,109.0,109.0,no
+130354,Engineer Release Pouring,TK_NotStart,1.0,34.0,34.0,no
+130355,Engineer inspection&approval for Slopped P.C,TK_NotStart,1.0,33.0,0.0,no
+130356,Engineer inspection&approval for water proofing,TK_NotStart,1.0,113.7,80.7,no
+130357,Engineer inspection&approval for Heat insulation,TK_NotStart,1.0,33.0,0.0,no
+130358,Engineer inspection&approval for Footing insulation,TK_NotStart,1.0,112.1,112.1,no
+130359,Engineer Release Pouring,TK_NotStart,1.0,34.0,34.0,no
+130360,Engineer inspection&approval for Slopped P.C,TK_NotStart,1.0,33.0,0.0,no
+130361,Engineer inspection&approval for water proofing,TK_NotStart,1.0,85.2,52.2,no
+130362,Engineer inspection&approval for Heat insulation,TK_NotStart,1.0,33.0,0.0,no
+130363,Engineer inspection&approval for Footing insulation,TK_NotStart,1.0,108.7,108.7,no
+130364,Engineer Release Pouring,TK_NotStart,1.0,34.0,34.0,no
+130365,Engineer inspection&approval for Slopped P.C,TK_NotStart,1.0,33.0,0.0,no
+130366,Engineer inspection&approval for water proofing,TK_NotStart,1.0,3.0,0.0,no
+130367,Engineer inspection&approval for Heat insulation,TK_NotStart,1.0,3.0,0.0,no
+130368,Engineer inspection&approval for Footing insulation,TK_NotStart,1.0,35.0,0.0,no
+130369,Engineer Release Pouring,TK_NotStart,1.0,4.0,4.0,no
+130370,Engineer inspection&approval for Slopped P.C,TK_NotStart,1.0,3.0,0.0,no
+130371,Engineer inspection&approval for water proofing,TK_NotStart,1.0,33.5,3.5,no
+130372,Engineer inspection&approval for Heat insulation,TK_NotStart,1.0,30.0,0.0,no
+130373,Engineer inspection&approval for Footing insulation,TK_NotStart,1.0,68.5,0.0,no
+130374,Engineer Release Pouring,TK_NotStart,1.0,31.0,31.0,no
+130375,Engineer inspection&approval for Slopped P.C,TK_NotStart,1.0,30.0,0.0,no
+130376,Engineer inspection&approval for water proofing,TK_NotStart,1.0,81.0,52.0,no
+130377,Engineer inspection&approval for Heat insulation,TK_NotStart,1.0,29.0,0.0,no
+130378,Engineer inspection&approval for Footing insulation,TK_NotStart,1.0,106.0,0.0,no
+130379,Engineer Release Pouring,TK_NotStart,1.0,30.0,30.0,no
+130380,Engineer inspection&approval for Slopped P.C,TK_NotStart,1.0,29.0,0.0,no
+130381,Engineer inspection&approval for water proofing,TK_NotStart,1.0,12.9,0.0,no
+130382,Engineer inspection&approval for Heat insulation,TK_NotStart,1.0,12.9,0.0,no
+130383,Engineer inspection&approval for Footing insulation,TK_NotStart,1.0,61.9,0.0,no
+130384,Engineer Release Pouring,TK_NotStart,1.0,12.9,0.0,no
+130385,Engineer inspection&approval for Slopped P.C,TK_NotStart,1.0,12.9,0.0,no
+130386,Engineer inspection&approval for water proofing,TK_NotStart,1.0,15.9,0.0,no
+130387,Engineer inspection&approval for Heat insulation,TK_NotStart,1.0,15.9,0.0,no
+130388,Engineer inspection&approval for Footing insulation,TK_NotStart,1.0,47.9,0.0,no
+130389,Engineer Release Pouring,TK_NotStart,1.0,16.9,16.9,no
+130390,Engineer inspection&approval for Slopped P.C,TK_NotStart,1.0,15.9,0.0,no
+130391,Engineer inspection&approval for water proofing,TK_NotStart,1.0,78.4,49.4,no
+130392,Engineer inspection&approval for Heat insulation,TK_NotStart,1.0,29.0,0.0,no
+130393,Engineer inspection&approval for Footing insulation,TK_NotStart,1.0,99.0,0.0,no
+130394,Engineer Release Pouring,TK_NotStart,1.0,29.0,0.0,no
+130395,Engineer inspection&approval for Slopped P.C,TK_NotStart,1.0,29.0,0.0,no
+130396,Engineer inspection&approval for water proofing,TK_NotStart,1.0,50.0,21.0,no
+130397,Engineer inspection&approval for Heat insulation,TK_NotStart,1.0,29.0,0.0,no
+130398,Engineer inspection&approval for Footing insulation,TK_NotStart,1.0,99.0,0.0,no
+130399,Engineer Release Pouring,TK_NotStart,1.0,30.0,30.0,no
+130400,Engineer inspection&approval for Slopped P.C,TK_NotStart,1.0,29.0,0.0,no
+130401,Engineer inspection&approval for water proofing,TK_NotStart,1.0,77.0,48.0,no
+130402,Engineer inspection&approval for Heat insulation,TK_NotStart,1.0,29.0,0.0,no
+130403,Engineer inspection&approval for Footing insulation,TK_NotStart,1.0,99.0,0.0,no
+130404,Engineer Release Pouring,TK_NotStart,1.0,30.0,30.0,no
+130405,Engineer inspection&approval for Slopped P.C,TK_NotStart,1.0,29.0,0.0,no
+130406,Engineer inspection&approval for water proofing,TK_NotStart,1.0,69.9,40.9,no
+130407,Engineer inspection&approval for Heat insulation,TK_NotStart,1.0,29.0,0.0,no
+130408,Engineer inspection&approval for Footing insulation,TK_NotStart,1.0,99.0,0.0,no
+130409,Engineer Release Pouring,TK_NotStart,1.0,30.0,30.0,no
+130410,Engineer inspection&approval for Slopped P.C,TK_NotStart,1.0,29.0,0.0,no
+130411,Engineer inspection&approval for water proofing,TK_NotStart,1.0,0.0,0.0,yes
+130412,Engineer inspection&approval for Heat insulation,TK_NotStart,1.0,0.0,0.0,yes
+130413,Engineer inspection&approval for Footing insulation,TK_NotStart,1.0,55.0,0.0,no
+130414,Engineer Release Pouring,TK_NotStart,1.0,1.0,1.0,no
+130415,Engineer inspection&approval for Slopped P.C,TK_NotStart,1.0,0.0,0.0,yes
+130416,Engineer inspection&approval for water proofing,TK_NotStart,1.0,66.5,37.5,no
+130417,Engineer inspection&approval for Heat insulation,TK_NotStart,1.0,29.0,0.0,no
+130418,Engineer inspection&approval for Footing insulation,TK_NotStart,1.0,97.0,0.0,no
+130419,Engineer Release Pouring,TK_NotStart,1.0,30.0,30.0,no
+130420,Engineer inspection&approval for Slopped P.C,TK_NotStart,1.0,29.0,0.0,no
+130421,Engineer inspection&approval for water proofing,TK_NotStart,1.0,57.0,28.0,no
+130422,Engineer inspection&approval for Heat insulation,TK_NotStart,1.0,29.0,0.0,no
+130423,Engineer inspection&approval for Footing insulation,TK_NotStart,1.0,97.0,0.0,no
+130424,Engineer Release Pouring,TK_NotStart,1.0,30.0,30.0,no
+130425,Engineer inspection&approval for Slopped P.C,TK_NotStart,1.0,29.0,0.0,no
+130426,Engineer inspection & approval formwork,TK_NotStart,1.0,15.9,0.0,no
+130427,Engineer inspection & approval steel work,TK_NotStart,1.0,15.9,0.0,no
+130428,Engineer Release Pouring,TK_NotStart,1.0,15.9,0.0,no
+130429,Engineer inspection & approval formwork,TK_Complete,0.0,81.4,0.0,no
+130430,Engineer inspection & approval steel work,TK_Complete,0.0,81.4,0.0,no
+130431,Engineer Release Pouring,TK_Complete,0.0,139.0,139.0,no
+130432,Engineer inspection & approval formwork,TK_Complete,0.0,53.0,0.0,no
+130433,Engineer inspection & approval steel work,TK_Complete,0.0,53.0,0.0,no
+130434,Engineer Release Pouring,TK_Complete,0.0,139.0,139.0,no
+130435,Engineer inspection & approval formwork,TK_Complete,0.0,83.4,0.0,no
+130436,Engineer inspection & approval steel work,TK_Complete,0.0,83.4,0.0,no
+130437,Engineer Release Pouring,TK_Complete,0.0,139.0,139.0,no
+130438,Engineer inspection & approval formwork,TK_Complete,0.0,74.9,0.0,no
+130439,Engineer inspection & approval steel work,TK_Complete,0.0,74.9,0.0,no
+130440,Engineer Release Pouring,TK_Complete,0.0,139.0,139.0,no
+130441,Engineer inspection & approval formwork,TK_NotStart,1.0,0.0,0.0,yes
+130442,Engineer inspection & approval steel work,TK_NotStart,1.0,0.0,0.0,yes
+130443,Engineer Release Pouring,TK_NotStart,1.0,118.0,118.0,no
+130444,Engineer inspection & approval formwork,TK_Complete,0.0,71.5,0.0,no
+130445,Engineer inspection & approval steel work,TK_Complete,0.0,71.5,0.0,no
+130446,Engineer Release Pouring,TK_Complete,0.0,139.0,139.0,no
+130447,Engineer inspection & approval formwork,TK_Complete,0.0,62.0,0.0,no
+130448,Engineer inspection & approval steel work,TK_Complete,0.0,62.0,0.0,no
+130449,Engineer Release Pouring,TK_Complete,0.0,139.0,139.0,no
+130450,Engineer inspection & approval formwork,TK_Complete,0.0,86.0,0.0,no
+130451,Engineer inspection & approval steel work,TK_Complete,0.0,86.0,0.0,no
+130452,Engineer Release Pouring,TK_Complete,0.0,139.0,139.0,no
+130453,Engineer inspection & approval formwork,TK_Complete,0.0,33.5,0.0,no
+130454,Engineer inspection & approval steel work,TK_Complete,0.0,33.5,0.0,no
+130455,Engineer Release Pouring,TK_Complete,0.0,105.0,105.0,no
+130456,Engineer inspection & approval formwork,TK_NotStart,1.0,3.0,0.0,no
+130457,Engineer inspection & approval steel work,TK_NotStart,1.0,3.0,0.0,no
+130458,Engineer Release Pouring,TK_NotStart,1.0,120.0,120.0,no
+130459,Engineer inspection & approval formwork,TK_Complete,0.0,108.7,0.0,no
+130460,Engineer inspection & approval steel work,TK_Complete,0.0,108.7,0.0,no
+130461,Engineer Release Pouring,TK_Complete,0.0,138.0,138.0,no
+130462,Engineer inspection & approval formwork,TK_Complete,0.0,120.4,0.0,no
+130463,Engineer inspection & approval steel work,TK_Complete,0.0,120.4,0.0,no
+130464,Engineer Release Pouring,TK_Complete,0.0,138.0,138.0,no
+130465,Engineer inspection & approval formwork,TK_Complete,0.0,99.5,0.0,no
+130466,Engineer inspection & approval steel work,TK_Complete,0.0,99.5,0.0,no
+130467,Engineer Release Pouring,TK_Complete,0.0,138.0,138.0,no
+130468,Engineer inspection & approval formwork,TK_Complete,0.0,120.4,0.0,no
+130469,Engineer inspection & approval steel work,TK_Complete,0.0,120.4,0.0,no
+130470,Engineer Release Pouring,TK_Complete,0.0,138.0,138.0,no
+130471,Engineer inspection & approval formwork,TK_Complete,0.0,108.3,0.0,no
+130472,Engineer inspection & approval steel work,TK_Complete,0.0,108.3,0.0,no
+130473,Engineer Release Pouring,TK_Complete,0.0,138.0,138.0,no
+130474,Slopped P.C Pouring,TK_NotStart,1.0,12.9,12.9,no
+130475,Slopped P.C Pouring,TK_NotStart,1.0,15.9,15.9,no
+130476,Slopped P.C Pouring,TK_NotStart,1.0,29.0,29.0,no
+130477,Slopped P.C Pouring,TK_NotStart,1.0,29.0,29.0,no
+130478,Slopped P.C Pouring,TK_NotStart,1.0,29.0,29.0,no
+130479,Slopped P.C Pouring,TK_NotStart,1.0,29.0,29.0,no
+130480,Slopped P.C Pouring,TK_NotStart,1.0,0.0,0.0,yes
+130481,Slopped P.C Pouring,TK_NotStart,1.0,29.0,29.0,no
+130482,Slopped P.C Pouring,TK_NotStart,1.0,29.0,29.0,no
+130483,Slopped P.C Pouring,TK_NotStart,1.0,29.0,29.0,no
+130484,Slopped P.C Pouring,TK_NotStart,1.0,30.0,30.0,no
+130485,Slopped P.C Pouring,TK_NotStart,1.0,3.0,3.0,no
+130486,Slopped P.C Pouring,TK_NotStart,1.0,33.0,33.0,no
+130487,Slopped P.C Pouring,TK_NotStart,1.0,33.0,33.0,no
+130488,Slopped P.C Pouring,TK_NotStart,1.0,33.0,33.0,no
+130489,Slopped P.C Pouring,TK_NotStart,1.0,33.0,33.0,no
+130490,Slopped P.C Pouring,TK_NotStart,1.0,33.0,33.0,no
+130491,Columns form works,TK_NotStart,4.0,3.0,0.0,no
+130492,Slab form works,TK_NotStart,10.0,3.0,0.0,no
+130493,Columns&Walls Pouring works,TK_NotStart,1.0,3.0,0.0,no
+130494,Columns&Walls Steel works,TK_NotStart,3.0,3.0,0.0,no
+130495,Slab steel works,TK_NotStart,4.0,3.0,0.0,no
+130496,Slab Pouring works,TK_NotStart,1.0,3.0,0.0,no
+130497,ColColumns&walls form works inspection,TK_NotStart,1.0,3.0,0.0,no
+130498,Columns&walls steel works inspection,TK_NotStart,1.0,3.0,0.0,no
+130499,Engineer Release Pouring,TK_NotStart,1.0,110.0,110.0,no
+130500,Engineer Release Pouring,TK_NotStart,1.0,93.0,93.0,no
+130501,Slab form works inspection,TK_NotStart,1.0,3.0,0.0,no
+130502,Slab steel works inspection,TK_NotStart,1.0,3.0,0.0,no
+130503,Columns & Walls form works,TK_Active,5.0,12.9,0.0,no
+130504,Slab form works,TK_Active,10.0,12.9,0.0,no
+130505,Columns&Walls Pouring works,TK_Active,0.2,12.9,0.0,no
+130506,Columns&Walls Steel works,TK_Active,0.3,12.9,0.0,no
+130507,Slab steel works,TK_Active,1.6,12.9,0.0,no
+130508,Slab Pouring works,TK_NotStart,1.0,12.9,0.0,no
+130509,ColColumns&walls form works inspection,TK_NotStart,1.0,12.9,0.0,no
+130510,Columns&walls steel works inspection,TK_NotStart,1.0,12.9,0.0,no
+130511,Engineer Release Pouring,TK_NotStart,1.0,12.9,0.0,no
+130512,Slab form works inspection,TK_NotStart,1.0,12.9,0.0,no
+130513,Slab steel works inspection,TK_NotStart,1.0,12.9,0.0,no
+130514,Engineer Release Pouring,TK_NotStart,1.0,12.9,0.0,no
+130515,Water proofing membrane For Basement Walls,TK_NotStart,5.0,34.5,0.0,no
+130516,Engineer inspection&approval for water proofing For Basement Walls,TK_NotStart,1.0,34.5,18.6,no
+130517,Water proofing membrane For basement Walls,TK_NotStart,3.0,33.5,0.0,no
+130518,Engineer inspection&approval for water proofing For basement Walls,TK_NotStart,1.0,33.5,0.0,no
+130519,Concrete design mix submitttal,TK_NotStart,1.0,18.9,0.0,no
+130520,Steel Rft. submittal,TK_NotStart,1.0,12.9,0.0,no
+130521,Bituminous paints submittals,TK_NotStart,1.0,115.0,0.0,no
+130522,Proofing memmbrane submittal,TK_NotStart,1.0,85.2,0.0,no
+130523,polyurethane foam submittal,TK_NotStart,1.0,29.0,0.0,no
+130524,Foam concrete submittal,TK_NotStart,1.0,95.0,0.0,no
+130525,Concrete design approval,TK_Complete,0.0,18.9,0.0,no
+130526,Steel Rft approval,TK_NotStart,1.0,12.9,0.0,no
+130527,Bituminous paints approval,TK_NotStart,1.0,115.0,6.3,no
+130528,proofing membrane approval,TK_NotStart,1.0,85.2,0.0,no
+130529,polyurethane foam approval,TK_NotStart,1.0,29.0,0.0,no
+130530,Foam concrete approval,TK_NotStart,1.0,95.0,62.0,no
+130531,polyurethane foam delivery(for cabines),TK_NotStart,1.0,33.0,0.0,no
+130532,polyurethane foam delivery(for hotels),TK_NotStart,1.0,29.0,0.0,no
+130533,Basement roof,TK_NotStart,1.0,26.4,0.0,no
+130534,Basement columns,TK_NotStart,1.0,21.0,0.0,no
+130535,Basement roof,TK_NotStart,1.0,31.0,0.0,no
+130536,Basement columns,TK_Complete,0.0,20.9,8.0,no
+130537,Basement roof,TK_NotStart,1.0,26.4,13.5,no
+130538,Basement columns,TK_NotStart,1.0,21.0,18.0,no
+130539,Basement roof,TK_NotStart,1.0,31.0,28.0,no
+130540,Basement columns,TK_Complete,0.0,20.9,0.0,no

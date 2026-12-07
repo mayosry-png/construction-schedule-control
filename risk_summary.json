@@ -1,0 +1,282 @@
+{
+  "project": "PORTO MATROUH",
+  "data_date": "2012-05-16",
+  "plan_finish": "2012-10-15",
+  "deterministic_finish": "2012-12-12",
+  "deterministic_working_days": 151.0,
+  "iterations": 10000,
+  "seed": 20261208,
+  "percentiles": {
+    "P10": {
+      "working_days": 117.8,
+      "date": "2012-10-26"
+    },
+    "P50": {
+      "working_days": 154.7,
+      "date": "2012-12-18"
+    },
+    "P80": {
+      "working_days": 221.9,
+      "date": "2013-03-21"
+    },
+    "P90": {
+      "working_days": 271.4,
+      "date": "2013-05-29"
+    },
+    "P95": {
+      "working_days": 317.4,
+      "date": "2013-08-01"
+    }
+  },
+  "probability_finish_by_plan_date": 0.0,
+  "probability_by_reference_date": {
+    "2012-10-15": 0.0,
+    "2012-11-15": 0.356,
+    "2012-12-15": 0.4908,
+    "2013-01-15": 0.6126,
+    "2013-02-15": 0.7191,
+    "2013-03-15": 0.789
+  },
+  "p80_buffer_working_days_beyond_plan": 112.9,
+  "mean_working_days": 176.6,
+  "std_working_days": 68.8,
+  "top_criticality": [
+    {
+      "activity": "Slopped plain concrete",
+      "activity_id": "129809",
+      "planned_days": 3.0,
+      "criticality_index": 0.449,
+      "correlation_with_finish": 0.805
+    },
+    {
+      "activity": "Engineer inspection&approval for Slopped P.C",
+      "activity_id": "130415",
+      "planned_days": 1.0,
+      "criticality_index": 0.449,
+      "correlation_with_finish": 0.798
+    },
+    {
+      "activity": "Heat insulation",
+      "activity_id": "129806",
+      "planned_days": 3.0,
+      "criticality_index": 0.449,
+      "correlation_with_finish": 0.809
+    },
+    {
+      "activity": "Engineer inspection&approval for Heat insulation",
+      "activity_id": "130412",
+      "planned_days": 1.0,
+      "criticality_index": 0.449,
+      "correlation_with_finish": 0.804
+    },
+    {
+      "activity": "Slopped P.C Pouring",
+      "activity_id": "130480",
+      "planned_days": 1.0,
+      "criticality_index": 0.437,
+      "correlation_with_finish": 0.806
+    },
+    {
+      "activity": "Columns steel works ISPECTION",
+      "activity_id": "130210",
+      "planned_days": 1.0,
+      "criticality_index": 0.422,
+      "correlation_with_finish": 0.806
+    },
+    {
+      "activity": "Columns form works ISPECTION",
+      "activity_id": "130113",
+      "planned_days": 1.0,
+      "criticality_index": 0.422,
+      "correlation_with_finish": 0.803
+    },
+    {
+      "activity": "Columns Steel works",
+      "activity_id": "129811",
+      "planned_days": 3.0,
+      "criticality_index": 0.422,
+      "correlation_with_finish": 0.809
+    },
+    {
+      "activity": "R.C footings Pouring works",
+      "activity_id": "129822",
+      "planned_days": 1.0,
+      "criticality_index": 0.422,
+      "correlation_with_finish": 0.806
+    },
+    {
+      "activity": "R.C footings form work",
+      "activity_id": "129797",
+      "planned_days": 7.0,
+      "criticality_index": 0.422,
+      "correlation_with_finish": 0.81
+    },
+    {
+      "activity": "Slab form works inspection",
+      "activity_id": "130213",
+      "planned_days": 1.0,
+      "criticality_index": 0.422,
+      "correlation_with_finish": 0.807
+    },
+    {
+      "activity": "Columns form works",
+      "activity_id": "129798",
+      "planned_days": 4.0,
+      "criticality_index": 0.422,
+      "correlation_with_finish": 0.803
+    },
+    {
+      "activity": "Slab form works",
+      "activity_id": "129799",
+      "planned_days": 15.0,
+      "criticality_index": 0.422,
+      "correlation_with_finish": 0.834
+    },
+    {
+      "activity": "Columns steel works ISPECTION",
+      "activity_id": "130220",
+      "planned_days": 1.0,
+      "criticality_index": 0.422,
+      "correlation_with_finish": 0.803
+    },
+    {
+      "activity": "Water proofing membrane",
+      "activity_id": "129805",
+      "planned_days": 7.0,
+      "criticality_index": 0.422,
+      "correlation_with_finish": 0.811
+    }
+  ],
+  "top_sensitivity": [
+    {
+      "activity": "Slab form works",
+      "activity_id": "129799",
+      "planned_days": 15.0,
+      "correlation_with_finish": 0.834,
+      "criticality_index": 0.422
+    },
+    {
+      "activity": "Slab form works",
+      "activity_id": "129803",
+      "planned_days": 15.0,
+      "correlation_with_finish": 0.83,
+      "criticality_index": 0.422
+    },
+    {
+      "activity": "Slab form works",
+      "activity_id": "129801",
+      "planned_days": 15.0,
+      "correlation_with_finish": 0.821,
+      "criticality_index": 0.422
+    },
+    {
+      "activity": "Slab form works",
+      "activity_id": "130009",
+      "planned_days": 10.0,
+      "correlation_with_finish": 0.817,
+      "criticality_index": 0.247
+    },
+    {
+      "activity": "P.C  footings formwork",
+      "activity_id": "129807",
+      "planned_days": 5.0,
+      "correlation_with_finish": 0.815,
+      "criticality_index": 0.411
+    },
+    {
+      "activity": "Engineer inspection&approval for Slopped P.C",
+      "activity_id": "130395",
+      "planned_days": 1.0,
+      "correlation_with_finish": 0.813,
+      "criticality_index": 0.035
+    },
+    {
+      "activity": "Columns Steel works",
+      "activity_id": "130023",
+      "planned_days": 3.0,
+      "correlation_with_finish": 0.812,
+      "criticality_index": 0.247
+    },
+    {
+      "activity": "Slopped plain concrete",
+      "activity_id": "129984",
+      "planned_days": 7.0,
+      "correlation_with_finish": 0.812,
+      "criticality_index": 0.0
+    },
+    {
+      "activity": "R.C footings steel works",
+      "activity_id": "129823",
+      "planned_days": 7.0,
+      "correlation_with_finish": 0.812,
+      "criticality_index": 0.422
+    },
+    {
+      "activity": "Engineer inspection&approval for Heat insulation",
+      "activity_id": "130347",
+      "planned_days": 1.0,
+      "correlation_with_finish": 0.812,
+      "criticality_index": 0.0
+    },
+    {
+      "activity": "Slab form works",
+      "activity_id": "130492",
+      "planned_days": 10.0,
+      "correlation_with_finish": 0.812,
+      "criticality_index": 0.247
+    },
+    {
+      "activity": "polyurethane foam delivery(for cabines)",
+      "activity_id": "130531",
+      "planned_days": 1.0,
+      "correlation_with_finish": 0.812,
+      "criticality_index": 0.0
+    },
+    {
+      "activity": "Water proofing membrane",
+      "activity_id": "129805",
+      "planned_days": 7.0,
+      "correlation_with_finish": 0.811,
+      "criticality_index": 0.422
+    },
+    {
+      "activity": "Ground floor columns",
+      "activity_id": "129605",
+      "planned_days": 1.0,
+      "correlation_with_finish": 0.811,
+      "criticality_index": 0.0
+    },
+    {
+      "activity": "Second floor slab",
+      "activity_id": "129473",
+      "planned_days": 1.0,
+      "correlation_with_finish": 0.811,
+      "criticality_index": 0.0
+    }
+  ],
+  "model_variants": {
+    "both levels (headline)": {
+      "P50_date": "2012-12-18",
+      "P80_date": "2013-03-22"
+    },
+    "project factor only": {
+      "P50_date": "2012-12-13",
+      "P80_date": "2013-03-13"
+    },
+    "activity noise only": {
+      "P50_date": "2012-12-17",
+      "P80_date": "2012-12-25"
+    }
+  },
+  "model": {
+    "project_factor_sample_size": 14,
+    "project_factor_median": 1.0,
+    "project_factor_sigma_log": 0.448,
+    "project_factor_cap": 3.5,
+    "activity_noise_half_width": 0.736,
+    "multiplier_clip": [
+      0.2,
+      4.0
+    ]
+  }
+}
